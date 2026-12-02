@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-11-30T21:40:00+03:00</generation-date>
+  <generation-date>2026-12-02T04:33:40+03:00</generation-date>
   <offer internal-id="431910">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431910</url>
     <location>
       <country>Россия</country>
@@ -48,7 +48,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431809</url>
     <location>
       <country>Россия</country>
@@ -91,7 +91,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431873</url>
     <location>
       <country>Россия</country>
@@ -134,7 +134,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431841</url>
     <location>
       <country>Россия</country>
@@ -173,54 +173,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431914">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431914</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>26877200</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>33596500</old-price>
-    <area>
-      <value>46.34</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9a56d05cc5f9ba49bab72468fcb54946a9ef71f7.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>1-комн. квартира, 46.34 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="432068">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432068</url>
     <location>
       <country>Россия</country>
@@ -259,54 +216,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431924">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431924</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>27249760</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>34062200</old-price>
-    <area>
-      <value>46.03</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>5</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/86a0ea92c94e7397df9d49c3d9acf5af3e06489c.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
-    <description>1-комн. квартира, 46.03 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431970">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431970</url>
     <location>
       <country>Россия</country>
@@ -349,7 +263,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431813</url>
     <location>
       <country>Россия</country>
@@ -388,11 +302,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431914">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431914</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>27414744</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>34268430</old-price>
+    <area>
+      <value>46.34</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9a56d05cc5f9ba49bab72468fcb54946a9ef71f7.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>1-комн. квартира, 46.34 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431915">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431915</url>
     <location>
       <country>Россия</country>
@@ -435,7 +392,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432078</url>
     <location>
       <country>Россия</country>
@@ -478,7 +435,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432044</url>
     <location>
       <country>Россия</country>
@@ -517,12 +474,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431934">
+  <offer internal-id="431924">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431934</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431924</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -533,17 +490,17 @@
       </metro>
     </location>
     <price>
-      <value>27797220</value>
+      <value>27792914</value>
       <currency>RUR</currency>
     </price>
-    <old-price>34746525</old-price>
+    <old-price>34741142</old-price>
     <area>
-      <value>45.87</value>
+      <value>46.03</value>
       <unit>кв.м</unit>
     </area>
     <rooms>1</rooms>
     <rooms-offered>1</rooms-offered>
-    <floor>7</floor>
+    <floor>5</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -551,9 +508,9 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/a630895961c084bfeed61ff29a0d099168de4e3f.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
-    <description>1-комн. квартира, 45.87 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/86a0ea92c94e7397df9d49c3d9acf5af3e06489c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
+    <description>1-комн. квартира, 46.03 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -564,7 +521,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431976</url>
     <location>
       <country>Россия</country>
@@ -607,7 +564,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431925</url>
     <location>
       <country>Россия</country>
@@ -650,7 +607,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432088</url>
     <location>
       <country>Россия</country>
@@ -693,7 +650,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432050</url>
     <location>
       <country>Россия</country>
@@ -736,7 +693,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431821</url>
     <location>
       <country>Россия</country>
@@ -775,11 +732,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431934">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431934</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>28352247</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>35440308</old-price>
+    <area>
+      <value>45.87</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/a630895961c084bfeed61ff29a0d099168de4e3f.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
+    <description>1-комн. квартира, 45.87 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431878">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431878</url>
     <location>
       <country>Россия</country>
@@ -822,7 +822,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431982</url>
     <location>
       <country>Россия</country>
@@ -865,7 +865,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431829</url>
     <location>
       <country>Россия</country>
@@ -908,7 +908,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432056</url>
     <location>
       <country>Россия</country>
@@ -951,7 +951,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431888</url>
     <location>
       <country>Россия</country>
@@ -994,7 +994,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431898</url>
     <location>
       <country>Россия</country>
@@ -1037,7 +1037,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431845</url>
     <location>
       <country>Россия</country>
@@ -1076,54 +1076,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432010">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432010</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>30827685</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>38534606</old-price>
-    <area>
-      <value>44.35</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>6</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9eb651232443b207af018e4b1d56a80a8936a086.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/41fc7c53d51ec707b582ca9787eda0df2138c269.svg</image>
-    <description>1-комн. квартира, 44.35 кв.м, Этаж 6/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431853">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431853</url>
     <location>
       <country>Россия</country>
@@ -1162,97 +1119,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432015">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432015</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>31781120</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>39726400</old-price>
-    <area>
-      <value>44.8</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>7</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/71380f9b5afb865f5302989662989549b3230e12.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
-    <description>1-комн. квартира, 44.8 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="432106">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432106</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>31876000</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>39845000</old-price>
-    <area>
-      <value>61.3</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/4831e09918802abdc9c0ca09bf1426c3dd949af0.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>1-комн. квартира, 61.3 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="432064">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432064</url>
     <location>
       <country>Россия</country>
@@ -1295,7 +1166,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431861</url>
     <location>
       <country>Россия</country>
@@ -1334,11 +1205,97 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="432106">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432106</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>32194760</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>40243450</old-price>
+    <area>
+      <value>61.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/4831e09918802abdc9c0ca09bf1426c3dd949af0.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>1-комн. квартира, 61.3 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="432010">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432010</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>32371065</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>40463831</old-price>
+    <area>
+      <value>44.35</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>6</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9eb651232443b207af018e4b1d56a80a8936a086.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/41fc7c53d51ec707b582ca9787eda0df2138c269.svg</image>
+    <description>1-комн. квартира, 44.35 кв.м, Этаж 6/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="432116">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432116</url>
     <location>
       <country>Россия</country>
@@ -1350,10 +1307,10 @@
       </metro>
     </location>
     <price>
-      <value>32663896</value>
+      <value>32989570</value>
       <currency>RUR</currency>
     </price>
-    <old-price>40829870</old-price>
+    <old-price>41236962</old-price>
     <area>
       <value>60.31</value>
       <unit>кв.м</unit>
@@ -1377,12 +1334,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432155">
+  <offer internal-id="432015">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432155</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432015</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -1393,17 +1350,17 @@
       </metro>
     </location>
     <price>
-      <value>33356158</value>
+      <value>33371520</value>
       <currency>RUR</currency>
     </price>
-    <old-price>41695197</old-price>
+    <old-price>41714400</old-price>
     <area>
-      <value>50.3</value>
+      <value>44.8</value>
       <unit>кв.м</unit>
     </area>
     <rooms>1</rooms>
     <rooms-offered>1</rooms-offered>
-    <floor>5</floor>
+    <floor>7</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -1411,9 +1368,9 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/5b168fd928e2325d7eec685b5f3eebe2f071a295.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
-    <description>1-комн. квартира, 50.3 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/71380f9b5afb865f5302989662989549b3230e12.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
+    <description>1-комн. квартира, 44.8 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -1424,7 +1381,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431871</url>
     <location>
       <country>Россия</country>
@@ -1463,11 +1420,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="432155">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432155</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>35026103</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>43782629</old-price>
+    <area>
+      <value>50.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>5</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/5b168fd928e2325d7eec685b5f3eebe2f071a295.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
+    <description>1-комн. квартира, 50.3 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431945">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431945</url>
     <location>
       <country>Россия</country>
@@ -1479,10 +1479,10 @@
       </metro>
     </location>
     <price>
-      <value>35273925</value>
+      <value>35982747</value>
       <currency>RUR</currency>
     </price>
-    <old-price>44092406</old-price>
+    <old-price>44978433</old-price>
     <area>
       <value>66.87</value>
       <unit>кв.м</unit>
@@ -1510,7 +1510,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432146</url>
     <location>
       <country>Россия</country>
@@ -1553,7 +1553,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432156</url>
     <location>
       <country>Россия</country>
@@ -1596,7 +1596,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432063</url>
     <location>
       <country>Россия</country>
@@ -1635,54 +1635,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432069">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432069</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>38552584</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>48190730</old-price>
-    <area>
-      <value>67.97</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/3c878300781a292a7c0c690a9444cd1719414e64.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>2-комн. квартира, 67.97 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431810">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431810</url>
     <location>
       <country>Россия</country>
@@ -1725,7 +1682,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431840</url>
     <location>
       <country>Россия</country>
@@ -1768,7 +1725,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431876</url>
     <location>
       <country>Россия</country>
@@ -1807,11 +1764,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="432069">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432069</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>39320645</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>49150806</old-price>
+    <area>
+      <value>67.97</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/3c878300781a292a7c0c690a9444cd1719414e64.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>2-комн. квартира, 67.97 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431872">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431872</url>
     <location>
       <country>Россия</country>
@@ -1854,7 +1854,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431886</url>
     <location>
       <country>Россия</country>
@@ -1893,54 +1893,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432144">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432144</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>40680122</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>50850153</old-price>
-    <area>
-      <value>67.59</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/518ee818bfe8364bf3e3d929e5237223c5b13f42.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>2-комн. квартира, 67.59 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431896">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431896</url>
     <location>
       <country>Россия</country>
@@ -1983,7 +1940,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431997</url>
     <location>
       <country>Россия</country>
@@ -2026,7 +1983,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431901</url>
     <location>
       <country>Россия</country>
@@ -2069,7 +2026,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432067</url>
     <location>
       <country>Россия</country>
@@ -2112,7 +2069,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432006</url>
     <location>
       <country>Россия</country>
@@ -2155,7 +2112,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431996</url>
     <location>
       <country>Россия</country>
@@ -2198,7 +2155,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432007</url>
     <location>
       <country>Россия</country>
@@ -2241,7 +2198,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432077</url>
     <location>
       <country>Россия</country>
@@ -2280,11 +2237,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="432144">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432144</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>42714581</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>53393227</old-price>
+    <area>
+      <value>67.59</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/518ee818bfe8364bf3e3d929e5237223c5b13f42.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>2-комн. квартира, 67.59 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431908">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431908</url>
     <location>
       <country>Россия</country>
@@ -2296,10 +2296,10 @@
       </metro>
     </location>
     <price>
-      <value>42950727</value>
+      <value>43376273</value>
       <currency>RUR</currency>
     </price>
-    <old-price>53688409</old-price>
+    <old-price>54220342</old-price>
     <area>
       <value>92.51</value>
       <unit>кв.м</unit>
@@ -2327,7 +2327,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432017</url>
     <location>
       <country>Россия</country>
@@ -2370,7 +2370,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432087</url>
     <location>
       <country>Россия</country>
@@ -2409,54 +2409,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431948">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431948</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>43771132</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>54713915</old-price>
-    <area>
-      <value>65.98</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ca045c7f3264a100713a758aedbf3a651a0487f8.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>2-комн. квартира, 65.98 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="432016">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432016</url>
     <location>
       <country>Россия</country>
@@ -2499,7 +2456,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431946</url>
     <location>
       <country>Россия</country>
@@ -2542,7 +2499,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431947</url>
     <location>
       <country>Россия</country>
@@ -2581,11 +2538,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431948">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431948</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>44648666</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>55810832</old-price>
+    <area>
+      <value>65.98</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ca045c7f3264a100713a758aedbf3a651a0487f8.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>2-комн. квартира, 65.98 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="432041">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432041</url>
     <location>
       <country>Россия</country>
@@ -2628,7 +2628,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431811</url>
     <location>
       <country>Россия</country>
@@ -2671,7 +2671,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431843</url>
     <location>
       <country>Россия</country>
@@ -2714,7 +2714,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431842</url>
     <location>
       <country>Россия</country>
@@ -2757,7 +2757,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431953</url>
     <location>
       <country>Россия</country>
@@ -2800,7 +2800,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431815</url>
     <location>
       <country>Россия</country>
@@ -2843,7 +2843,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431992</url>
     <location>
       <country>Россия</country>
@@ -2882,54 +2882,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431808">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431808</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>45853315</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>57316644</old-price>
-    <area>
-      <value>95.48</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>2</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/aebb7c1c25514e082274b024293c483fa92b2662.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/8a9db6c5584db6fa21e044e165b88a40e869682a.svg</image>
-    <description>3-комн. квартира, 95.48 кв.м, Этаж 2/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431851">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431851</url>
     <location>
       <country>Россия</country>
@@ -2972,7 +2929,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431959</url>
     <location>
       <country>Россия</country>
@@ -3011,11 +2968,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431808">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431808</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>46311619</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>57889524</old-price>
+    <area>
+      <value>95.48</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>2</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/aebb7c1c25514e082274b024293c483fa92b2662.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/8a9db6c5584db6fa21e044e165b88a40e869682a.svg</image>
+    <description>3-комн. квартира, 95.48 кв.м, Этаж 2/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431967">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431967</url>
     <location>
       <country>Россия</country>
@@ -3058,7 +3058,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431814</url>
     <location>
       <country>Россия</country>
@@ -3101,7 +3101,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431823</url>
     <location>
       <country>Россия</country>
@@ -3144,7 +3144,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431844</url>
     <location>
       <country>Россия</country>
@@ -3187,7 +3187,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431877</url>
     <location>
       <country>Россия</country>
@@ -3230,7 +3230,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431859</url>
     <location>
       <country>Россия</country>
@@ -3273,7 +3273,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431875</url>
     <location>
       <country>Россия</country>
@@ -3316,7 +3316,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432104</url>
     <location>
       <country>Россия</country>
@@ -3359,7 +3359,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431831</url>
     <location>
       <country>Россия</country>
@@ -3402,7 +3402,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431874</url>
     <location>
       <country>Россия</country>
@@ -3445,7 +3445,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431885</url>
     <location>
       <country>Россия</country>
@@ -3488,7 +3488,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431822</url>
     <location>
       <country>Россия</country>
@@ -3531,7 +3531,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431887</url>
     <location>
       <country>Россия</country>
@@ -3574,7 +3574,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431852</url>
     <location>
       <country>Россия</country>
@@ -3617,7 +3617,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432026</url>
     <location>
       <country>Россия</country>
@@ -3660,7 +3660,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431830</url>
     <location>
       <country>Россия</country>
@@ -3703,7 +3703,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431895</url>
     <location>
       <country>Россия</country>
@@ -3746,7 +3746,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431897</url>
     <location>
       <country>Россия</country>
@@ -3789,7 +3789,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431860</url>
     <location>
       <country>Россия</country>
@@ -3832,7 +3832,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431949</url>
     <location>
       <country>Россия</country>
@@ -3875,7 +3875,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432043</url>
     <location>
       <country>Россия</country>
@@ -3918,7 +3918,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431968</url>
     <location>
       <country>Россия</country>
@@ -3961,7 +3961,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431955</url>
     <location>
       <country>Россия</country>
@@ -4000,54 +4000,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431913">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431913</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>51180320</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>63975400</old-price>
-    <area>
-      <value>92.45</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0140f9231f49545f43a77ce39b08af53bd4ec0d2.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>3-комн. квартира, 92.45 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431846">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431846</url>
     <location>
       <country>Россия</country>
@@ -4086,12 +4043,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431812">
+  <offer internal-id="431913">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431812</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431913</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -4102,27 +4059,27 @@
       </metro>
     </location>
     <price>
-      <value>51710400</value>
+      <value>51688795</value>
       <currency>RUR</currency>
     </price>
-    <old-price>64638000</old-price>
+    <old-price>64610993</old-price>
     <area>
-      <value>94.5</value>
+      <value>92.45</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
     <floor>3</floor>
     <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
     <built-year>2029</built-year>
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0056d8160083da18051b0506c58757969e0a3fc4.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/297ed88b60fb40fb683f12691db6fe37514ac9b4.svg</image>
-    <description>3-комн. квартира, 94.5 кв.м, Этаж 3/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0140f9231f49545f43a77ce39b08af53bd4ec0d2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>3-комн. квартира, 92.45 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -4133,7 +4090,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432049</url>
     <location>
       <country>Россия</country>
@@ -4176,7 +4133,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431961</url>
     <location>
       <country>Россия</country>
@@ -4215,11 +4172,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431812">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431812</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>52230150</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>65287687</old-price>
+    <area>
+      <value>94.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0056d8160083da18051b0506c58757969e0a3fc4.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/297ed88b60fb40fb683f12691db6fe37514ac9b4.svg</image>
+    <description>3-комн. квартира, 94.5 кв.м, Этаж 3/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431838">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431838</url>
     <location>
       <country>Россия</country>
@@ -4258,54 +4258,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431923">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431923</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>52505320</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>65631650</old-price>
-    <area>
-      <value>92.05</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>5</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d82b4b24862ab49c2ef03679e8f9efb59f03ee82.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
-    <description>3-комн. квартира, 92.05 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431854">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431854</url>
     <location>
       <country>Россия</country>
@@ -4348,7 +4305,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431969</url>
     <location>
       <country>Россия</country>
@@ -4387,12 +4344,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431820">
+  <offer internal-id="431923">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431820</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431923</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -4403,27 +4360,27 @@
       </metro>
     </location>
     <price>
-      <value>53010360</value>
+      <value>53030005</value>
       <currency>RUR</currency>
     </price>
-    <old-price>66262950</old-price>
+    <old-price>66287506</old-price>
     <area>
-      <value>93.99</value>
+      <value>92.05</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
     <floor>5</floor>
     <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
     <built-year>2029</built-year>
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/b00bea7571d50e8e59a16100b44deedf8b0937e4.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/91a61ee3a09ffa7b9cc41703a5621e972e214fca.svg</image>
-    <description>3-комн. квартира, 93.99 кв.м, Этаж 5/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d82b4b24862ab49c2ef03679e8f9efb59f03ee82.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
+    <description>3-комн. квартира, 92.05 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -4434,7 +4391,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432055</url>
     <location>
       <country>Россия</country>
@@ -4477,7 +4434,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432114</url>
     <location>
       <country>Россия</country>
@@ -4520,7 +4477,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431879</url>
     <location>
       <country>Россия</country>
@@ -4559,11 +4516,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431820">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431820</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>53536704</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>66920880</old-price>
+    <area>
+      <value>93.99</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>5</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/b00bea7571d50e8e59a16100b44deedf8b0937e4.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/91a61ee3a09ffa7b9cc41703a5621e972e214fca.svg</image>
+    <description>3-комн. квартира, 93.99 кв.м, Этаж 5/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="431862">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431862</url>
     <location>
       <country>Россия</country>
@@ -4606,7 +4606,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431975</url>
     <location>
       <country>Россия</country>
@@ -4645,54 +4645,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431828">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431828</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>54303992</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>67879990</old-price>
-    <area>
-      <value>93.37</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>7</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/1ac0ad42673ee2f90e4dfadbf64b35738ce56536.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/731c16e8053b598cd128f8d610a35484077e1f4b.svg</image>
-    <description>3-комн. квартира, 93.37 кв.м, Этаж 7/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="432124">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432124</url>
     <location>
       <country>Россия</country>
@@ -4735,7 +4692,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431971</url>
     <location>
       <country>Россия</country>
@@ -4778,7 +4735,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431889</url>
     <location>
       <country>Россия</country>
@@ -4817,11 +4774,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="431828">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431828</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>54845538</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>68556922</old-price>
+    <area>
+      <value>93.37</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>7</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/1ac0ad42673ee2f90e4dfadbf64b35738ce56536.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/731c16e8053b598cd128f8d610a35484077e1f4b.svg</image>
+    <description>3-комн. квартира, 93.37 кв.м, Этаж 7/9, корпус 1. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="432028">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432028</url>
     <location>
       <country>Россия</country>
@@ -4864,7 +4864,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431981</url>
     <location>
       <country>Россия</country>
@@ -4907,7 +4907,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431899</url>
     <location>
       <country>Россия</country>
@@ -4950,7 +4950,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431977</url>
     <location>
       <country>Россия</country>
@@ -4993,7 +4993,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432032</url>
     <location>
       <country>Россия</country>
@@ -5036,7 +5036,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431983</url>
     <location>
       <country>Россия</country>
@@ -5079,7 +5079,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431837</url>
     <location>
       <country>Россия</country>
@@ -5122,7 +5122,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432036</url>
     <location>
       <country>Россия</country>
@@ -5165,7 +5165,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432025</url>
     <location>
       <country>Россия</country>
@@ -5208,7 +5208,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432107</url>
     <location>
       <country>Россия</country>
@@ -5251,7 +5251,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432117</url>
     <location>
       <country>Россия</country>
@@ -5294,7 +5294,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432127</url>
     <location>
       <country>Россия</country>
@@ -5337,7 +5337,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432071</url>
     <location>
       <country>Россия</country>
@@ -5380,7 +5380,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432142</url>
     <location>
       <country>Россия</country>
@@ -5423,7 +5423,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432070</url>
     <location>
       <country>Россия</country>
@@ -5466,7 +5466,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432045</url>
     <location>
       <country>Россия</country>
@@ -5509,7 +5509,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431917</url>
     <location>
       <country>Россия</country>
@@ -5548,97 +5548,11 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="431994">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431994</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>66444000</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>83055000</old-price>
-    <area>
-      <value>110.74</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/a63294cf8cb589c3d539a7a1d84b6ee6e59513af.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>3-комн. квартира, 110.74 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="431993">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/431993</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>66456000</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>83070000</old-price>
-    <area>
-      <value>110.76</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>3</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/235477148f7c38ad51e8d9a3da9a638c87d84baa.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>3-комн. квартира, 110.76 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="431911">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431911</url>
     <location>
       <country>Россия</country>
@@ -5681,7 +5595,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432105</url>
     <location>
       <country>Россия</country>
@@ -5724,7 +5638,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432051</url>
     <location>
       <country>Россия</country>
@@ -5763,12 +5677,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432143">
+  <offer internal-id="431994">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432143</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431994</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -5779,12 +5693,12 @@
       </metro>
     </location>
     <price>
-      <value>68516200</value>
+      <value>68437320</value>
       <currency>RUR</currency>
     </price>
-    <old-price>85645250</old-price>
+    <old-price>85546650</old-price>
     <area>
-      <value>110.51</value>
+      <value>110.74</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
@@ -5797,9 +5711,52 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e57c7a817929845ee3f89f9412b0cc0377993ba3.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/a63294cf8cb589c3d539a7a1d84b6ee6e59513af.svg</image>
     <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
-    <description>3-комн. квартира, 110.51 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <description>3-комн. квартира, 110.74 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="431993">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/431993</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>68449680</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>85562100</old-price>
+    <area>
+      <value>110.76</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>3</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/235477148f7c38ad51e8d9a3da9a638c87d84baa.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>3-комн. квартира, 110.76 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -5810,7 +5767,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431916</url>
     <location>
       <country>Россия</country>
@@ -5853,7 +5810,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432115</url>
     <location>
       <country>Россия</country>
@@ -5896,7 +5853,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432057</url>
     <location>
       <country>Россия</country>
@@ -5939,7 +5896,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432027</url>
     <location>
       <country>Россия</country>
@@ -5982,7 +5939,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431927</url>
     <location>
       <country>Россия</country>
@@ -6021,12 +5978,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432004">
+  <offer internal-id="432143">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432004</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432143</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6037,17 +5994,17 @@
       </metro>
     </location>
     <price>
-      <value>71180800</value>
+      <value>71942010</value>
       <currency>RUR</currency>
     </price>
-    <old-price>88976000</old-price>
+    <old-price>89927512</old-price>
     <area>
-      <value>111.22</value>
+      <value>110.51</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
-    <floor>5</floor>
+    <floor>3</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -6055,52 +6012,9 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c9b742a77a740e607c2030767b8bbd982721dcf2.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
-    <description>3-комн. квартира, 111.22 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="432003">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432003</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>71193600</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>88992000</old-price>
-    <area>
-      <value>111.24</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
-    <floor>5</floor>
-    <floors-total>9</floors-total>
-    <building-name>ЖК «Акватория», корпус 2</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2029</built-year>
-    <ready-quarter>2</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/26abc145a7a95eee6bd63e90606a3ec24bb3d3e6.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
-    <description>3-комн. квартира, 111.24 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e57c7a817929845ee3f89f9412b0cc0377993ba3.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aa020c0fda243beafbb3c1369de75215d04e8d10.svg</image>
+    <description>3-комн. квартира, 110.51 кв.м, Этаж 3/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6111,7 +6025,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432125</url>
     <location>
       <country>Россия</country>
@@ -6154,7 +6068,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432031</url>
     <location>
       <country>Россия</country>
@@ -6193,12 +6107,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432009">
+  <offer internal-id="432004">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432009</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432004</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6209,17 +6123,17 @@
       </metro>
     </location>
     <price>
-      <value>73088400</value>
+      <value>73316224</value>
       <currency>RUR</currency>
     </price>
-    <old-price>91360500</old-price>
+    <old-price>91645280</old-price>
     <area>
-      <value>110.74</value>
+      <value>111.22</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
-    <floor>6</floor>
+    <floor>5</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -6227,9 +6141,52 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/1496192f5e52e08def55e920beedd084bc8c5a08.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/41fc7c53d51ec707b582ca9787eda0df2138c269.svg</image>
-    <description>3-комн. квартира, 110.74 кв.м, Этаж 6/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c9b742a77a740e607c2030767b8bbd982721dcf2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
+    <description>3-комн. квартира, 111.22 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="432003">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432003</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>73329408</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>91661760</old-price>
+    <area>
+      <value>111.24</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>5</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/26abc145a7a95eee6bd63e90606a3ec24bb3d3e6.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/3d4af0035317917d6557d413dc09b7fae9bdb330.svg</image>
+    <description>3-комн. квартира, 111.24 кв.м, Этаж 5/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6240,7 +6197,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431926</url>
     <location>
       <country>Россия</country>
@@ -6283,7 +6240,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432035</url>
     <location>
       <country>Россия</country>
@@ -6326,7 +6283,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431937</url>
     <location>
       <country>Россия</country>
@@ -6365,12 +6322,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432013">
+  <offer internal-id="432009">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432013</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432009</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6381,17 +6338,17 @@
       </metro>
     </location>
     <price>
-      <value>75330400</value>
+      <value>75281052</value>
       <currency>RUR</currency>
     </price>
-    <old-price>94163000</old-price>
+    <old-price>94101315</old-price>
     <area>
-      <value>110.78</value>
+      <value>110.74</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
-    <floor>7</floor>
+    <floor>6</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -6399,9 +6356,9 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8db7f32c7bbe45416db0337b100b509e7ac90c18.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
-    <description>3-комн. квартира, 110.78 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/1496192f5e52e08def55e920beedd084bc8c5a08.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/41fc7c53d51ec707b582ca9787eda0df2138c269.svg</image>
+    <description>3-комн. квартира, 110.74 кв.м, Этаж 6/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6412,7 +6369,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432103</url>
     <location>
       <country>Россия</country>
@@ -6455,7 +6412,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432037</url>
     <location>
       <country>Россия</country>
@@ -6498,7 +6455,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431965</url>
     <location>
       <country>Россия</country>
@@ -6541,7 +6498,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431936</url>
     <location>
       <country>Россия</country>
@@ -6584,7 +6541,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432113</url>
     <location>
       <country>Россия</country>
@@ -6623,12 +6580,12 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
-  <offer internal-id="432018">
+  <offer internal-id="432013">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
-    <url>https://psk-info.ru/flats/432018</url>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432013</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6639,17 +6596,17 @@
       </metro>
     </location>
     <price>
-      <value>79018436</value>
+      <value>77590312</value>
       <currency>RUR</currency>
     </price>
-    <old-price>98773045</old-price>
+    <old-price>96987890</old-price>
     <area>
-      <value>94.57</value>
+      <value>110.78</value>
       <unit>кв.м</unit>
     </area>
     <rooms>3</rooms>
     <rooms-offered>3</rooms-offered>
-    <floor>8</floor>
+    <floor>7</floor>
     <floors-total>9</floors-total>
     <building-name>ЖК «Акватория», корпус 2</building-name>
     <building-type>монолитный</building-type>
@@ -6657,9 +6614,9 @@
     <ready-quarter>2</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8424323299ce8ef3e78545f3dee48c00b787abe7.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/9ccdc3dc16d21ee00162b1250f3f383daecfa0b6.svg</image>
-    <description>3-комн. квартира, 94.57 кв.м, Этаж 8/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8db7f32c7bbe45416db0337b100b509e7ac90c18.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/266f9e5649be90cd79770c87d796cc2de0832d73.svg</image>
+    <description>3-комн. квартира, 110.78 кв.м, Этаж 7/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6670,7 +6627,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432123</url>
     <location>
       <country>Россия</country>
@@ -6709,11 +6666,54 @@
       <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
     </sales-agent>
   </offer>
+  <offer internal-id="432018">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
+    <url>https://psk-info.ru/flats/432018</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, Выборгская набережная, 61</address>
+      <metro>
+        <name>Петроградская</name>
+      </metro>
+    </location>
+    <price>
+      <value>81392143</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>101740179</old-price>
+    <area>
+      <value>94.57</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>8</floor>
+    <floors-total>9</floors-total>
+    <building-name>ЖК «Акватория», корпус 2</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2029</built-year>
+    <ready-quarter>2</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8424323299ce8ef3e78545f3dee48c00b787abe7.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/9ccdc3dc16d21ee00162b1250f3f383daecfa0b6.svg</image>
+    <description>3-комн. квартира, 94.57 кв.м, Этаж 8/9, корпус 2. ЖК «Акватория» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 2 кв. 2029 г. Скидка 20%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/akvatoriya-premialnyj-dom</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="432042">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432042</url>
     <location>
       <country>Россия</country>
@@ -6756,7 +6756,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/431966</url>
     <location>
       <country>Россия</country>
@@ -6799,7 +6799,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432133</url>
     <location>
       <country>Россия</country>
@@ -6842,7 +6842,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432024</url>
     <location>
       <country>Россия</country>
@@ -6885,7 +6885,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-11-30T21:40:00+03:00</creation-date>
+    <creation-date>2026-12-02T04:33:40+03:00</creation-date>
     <url>https://psk-info.ru/flats/432023</url>
     <location>
       <country>Россия</country>
