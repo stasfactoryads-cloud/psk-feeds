@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-11T01:08:09+03:00</generation-date>
+  <generation-date>2026-12-12T02:00:03+03:00</generation-date>
   <offer internal-id="401571">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401571</url>
     <location>
       <country>Россия</country>
@@ -17,10 +17,10 @@
       </metro>
     </location>
     <price>
-      <value>14445317</value>
+      <value>14445313</value>
       <currency>RUR</currency>
     </price>
-    <old-price>16994490</old-price>
+    <old-price>16994486</old-price>
     <area>
       <value>29.45</value>
       <unit>кв.м</unit>
@@ -48,7 +48,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401578</url>
     <location>
       <country>Россия</country>
@@ -60,10 +60,10 @@
       </metro>
     </location>
     <price>
-      <value>14473478</value>
+      <value>14473467</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17027621</old-price>
+    <old-price>17027608</old-price>
     <area>
       <value>29.45</value>
       <unit>кв.м</unit>
@@ -91,7 +91,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401585</url>
     <location>
       <country>Россия</country>
@@ -103,10 +103,10 @@
       </metro>
     </location>
     <price>
-      <value>14601770</value>
+      <value>14601781</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17178553</old-price>
+    <old-price>17178566</old-price>
     <area>
       <value>29.45</value>
       <unit>кв.м</unit>
@@ -134,7 +134,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401792</url>
     <location>
       <country>Россия</country>
@@ -146,10 +146,10 @@
       </metro>
     </location>
     <price>
-      <value>14719573</value>
+      <value>14719569</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17317145</old-price>
+    <old-price>17317141</old-price>
     <area>
       <value>30.81</value>
       <unit>кв.м</unit>
@@ -177,7 +177,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401797</url>
     <location>
       <country>Россия</country>
@@ -189,10 +189,10 @@
       </metro>
     </location>
     <price>
-      <value>14853789</value>
+      <value>14853778</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17475046</old-price>
+    <old-price>17475033</old-price>
     <area>
       <value>30.81</value>
       <unit>кв.м</unit>
@@ -220,7 +220,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401802</url>
     <location>
       <country>Россия</country>
@@ -232,10 +232,10 @@
       </metro>
     </location>
     <price>
-      <value>14883251</value>
+      <value>14883263</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17509708</old-price>
+    <old-price>17509721</old-price>
     <area>
       <value>30.81</value>
       <unit>кв.м</unit>
@@ -263,7 +263,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401606</url>
     <location>
       <country>Россия</country>
@@ -275,10 +275,10 @@
       </metro>
     </location>
     <price>
-      <value>14908418</value>
+      <value>14908414</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17539315</old-price>
+    <old-price>17539311</old-price>
     <area>
       <value>29.45</value>
       <unit>кв.м</unit>
@@ -306,7 +306,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401807</url>
     <location>
       <country>Россия</country>
@@ -318,10 +318,10 @@
       </metro>
     </location>
     <price>
-      <value>14912713</value>
+      <value>14912717</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17544369</old-price>
+    <old-price>17544373</old-price>
     <area>
       <value>30.81</value>
       <unit>кв.м</unit>
@@ -349,7 +349,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401613</url>
     <location>
       <country>Россия</country>
@@ -361,10 +361,10 @@
       </metro>
     </location>
     <price>
-      <value>15049226</value>
+      <value>15049215</value>
       <currency>RUR</currency>
     </price>
-    <old-price>17704971</old-price>
+    <old-price>17704958</old-price>
     <area>
       <value>29.45</value>
       <unit>кв.м</unit>
@@ -392,7 +392,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401565</url>
     <location>
       <country>Россия</country>
@@ -404,10 +404,10 @@
       </metro>
     </location>
     <price>
-      <value>16997413</value>
+      <value>16997427</value>
       <currency>RUR</currency>
     </price>
-    <old-price>19996956</old-price>
+    <old-price>19996972</old-price>
     <area>
       <value>36.47</value>
       <unit>кв.м</unit>
@@ -435,7 +435,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401697</url>
     <location>
       <country>Россия</country>
@@ -447,10 +447,10 @@
       </metro>
     </location>
     <price>
-      <value>17077295</value>
+      <value>17077291</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20090936</old-price>
+    <old-price>20090931</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -478,7 +478,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401572</url>
     <location>
       <country>Россия</country>
@@ -490,10 +490,10 @@
       </metro>
     </location>
     <price>
-      <value>17152410</value>
+      <value>17152424</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20179306</old-price>
+    <old-price>20179322</old-price>
     <area>
       <value>36.47</value>
       <unit>кв.м</unit>
@@ -521,7 +521,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401704</url>
     <location>
       <country>Россия</country>
@@ -533,10 +533,10 @@
       </metro>
     </location>
     <price>
-      <value>17221880</value>
+      <value>17221876</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20261036</old-price>
+    <old-price>20261031</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -564,7 +564,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401586</url>
     <location>
       <country>Россия</country>
@@ -576,10 +576,10 @@
       </metro>
     </location>
     <price>
-      <value>17400406</value>
+      <value>17400420</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20471066</old-price>
+    <old-price>20471082</old-price>
     <area>
       <value>36.47</value>
       <unit>кв.м</unit>
@@ -607,7 +607,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401575</url>
     <location>
       <country>Россия</country>
@@ -619,10 +619,10 @@
       </metro>
     </location>
     <price>
-      <value>17675012</value>
+      <value>17675025</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20794132</old-price>
+    <old-price>20794147</old-price>
     <area>
       <value>33.96</value>
       <unit>кв.м</unit>
@@ -650,7 +650,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401582</url>
     <location>
       <country>Россия</country>
@@ -662,10 +662,10 @@
       </metro>
     </location>
     <price>
-      <value>17703878</value>
+      <value>17703891</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20828092</old-price>
+    <old-price>20828107</old-price>
     <area>
       <value>33.96</value>
       <unit>кв.м</unit>
@@ -693,7 +693,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401607</url>
     <location>
       <country>Россия</country>
@@ -705,10 +705,10 @@
       </metro>
     </location>
     <price>
-      <value>17780150</value>
+      <value>17780146</value>
       <currency>RUR</currency>
     </price>
-    <old-price>20917824</old-price>
+    <old-price>20917819</old-price>
     <area>
       <value>36.47</value>
       <unit>кв.м</unit>
@@ -736,7 +736,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401614</url>
     <location>
       <country>Россия</country>
@@ -748,10 +748,10 @@
       </metro>
     </location>
     <price>
-      <value>17950647</value>
+      <value>17950643</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21118409</old-price>
+    <old-price>21118404</old-price>
     <area>
       <value>36.47</value>
       <unit>кв.м</unit>
@@ -779,7 +779,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401718</url>
     <location>
       <country>Россия</country>
@@ -791,10 +791,10 @@
       </metro>
     </location>
     <price>
-      <value>17984566</value>
+      <value>17984570</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21158313</old-price>
+    <old-price>21158318</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -822,7 +822,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401732</url>
     <location>
       <country>Россия</country>
@@ -834,10 +834,10 @@
       </metro>
     </location>
     <price>
-      <value>18176141</value>
+      <value>18176137</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21383696</old-price>
+    <old-price>21383691</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -865,7 +865,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401739</url>
     <location>
       <country>Россия</country>
@@ -877,10 +877,10 @@
       </metro>
     </location>
     <price>
-      <value>18338799</value>
+      <value>18338787</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21575058</old-price>
+    <old-price>21575043</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -908,7 +908,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401589</url>
     <location>
       <country>Россия</country>
@@ -920,10 +920,10 @@
       </metro>
     </location>
     <price>
-      <value>18432745</value>
+      <value>18432740</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21685582</old-price>
+    <old-price>21685577</old-price>
     <area>
       <value>33.96</value>
       <unit>кв.м</unit>
@@ -951,7 +951,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401695</url>
     <location>
       <country>Россия</country>
@@ -963,10 +963,10 @@
       </metro>
     </location>
     <price>
-      <value>18458534</value>
+      <value>18458529</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21715923</old-price>
+    <old-price>21715917</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -994,7 +994,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401746</url>
     <location>
       <country>Россия</country>
@@ -1006,10 +1006,10 @@
       </metro>
     </location>
     <price>
-      <value>18497843</value>
+      <value>18497830</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21762168</old-price>
+    <old-price>21762153</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -1037,7 +1037,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401711</url>
     <location>
       <country>Россия</country>
@@ -1079,7 +1079,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401702</url>
     <location>
       <country>Россия</country>
@@ -1091,10 +1091,10 @@
       </metro>
     </location>
     <price>
-      <value>18632487</value>
+      <value>18632482</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21920573</old-price>
+    <old-price>21920567</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1122,7 +1122,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401709</url>
     <location>
       <country>Россия</country>
@@ -1134,10 +1134,10 @@
       </metro>
     </location>
     <price>
-      <value>18671626</value>
+      <value>18671611</value>
       <currency>RUR</currency>
     </price>
-    <old-price>21966619</old-price>
+    <old-price>21966601</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1165,7 +1165,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401716</url>
     <location>
       <country>Россия</country>
@@ -1177,10 +1177,10 @@
       </metro>
     </location>
     <price>
-      <value>18710765</value>
+      <value>18710781</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22012665</old-price>
+    <old-price>22012683</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1208,7 +1208,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401644</url>
     <location>
       <country>Россия</country>
@@ -1220,10 +1220,10 @@
       </metro>
     </location>
     <price>
-      <value>18712306</value>
+      <value>18712291</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22014478</old-price>
+    <old-price>22014460</old-price>
     <area>
       <value>39.51</value>
       <unit>кв.м</unit>
@@ -1251,7 +1251,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401845</url>
     <location>
       <country>Россия</country>
@@ -1263,10 +1263,10 @@
       </metro>
     </location>
     <price>
-      <value>18776829</value>
+      <value>18776844</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22090387</old-price>
+    <old-price>22090405</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1294,7 +1294,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401730</url>
     <location>
       <country>Россия</country>
@@ -1306,10 +1306,10 @@
       </metro>
     </location>
     <price>
-      <value>18784695</value>
+      <value>18784700</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22099641</old-price>
+    <old-price>22099647</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1337,7 +1337,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401610</url>
     <location>
       <country>Россия</country>
@@ -1349,10 +1349,10 @@
       </metro>
     </location>
     <price>
-      <value>18786353</value>
+      <value>18786366</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22101592</old-price>
+    <old-price>22101607</old-price>
     <area>
       <value>33.96</value>
       <unit>кв.м</unit>
@@ -1380,7 +1380,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401760</url>
     <location>
       <country>Россия</country>
@@ -1392,10 +1392,10 @@
       </metro>
     </location>
     <price>
-      <value>18819545</value>
+      <value>18819557</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22140641</old-price>
+    <old-price>22140656</old-price>
     <area>
       <value>34.02</value>
       <unit>кв.м</unit>
@@ -1423,7 +1423,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401737</url>
     <location>
       <country>Россия</country>
@@ -1435,10 +1435,10 @@
       </metro>
     </location>
     <price>
-      <value>18823834</value>
+      <value>18823829</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22145688</old-price>
+    <old-price>22145682</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1466,7 +1466,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401744</url>
     <location>
       <country>Россия</country>
@@ -1478,10 +1478,10 @@
       </metro>
     </location>
     <price>
-      <value>18862974</value>
+      <value>18862958</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22191734</old-price>
+    <old-price>22191716</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1509,7 +1509,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401649</url>
     <location>
       <country>Россия</country>
@@ -1521,10 +1521,10 @@
       </metro>
     </location>
     <price>
-      <value>18880223</value>
+      <value>18880209</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22212028</old-price>
+    <old-price>22212010</old-price>
     <area>
       <value>39.51</value>
       <unit>кв.м</unit>
@@ -1552,7 +1552,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401758</url>
     <location>
       <country>Россия</country>
@@ -1564,10 +1564,10 @@
       </metro>
     </location>
     <price>
-      <value>18941252</value>
+      <value>18941257</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22283826</old-price>
+    <old-price>22283832</old-price>
     <area>
       <value>40.93</value>
       <unit>кв.м</unit>
@@ -1595,7 +1595,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401852</url>
     <location>
       <country>Россия</country>
@@ -1607,10 +1607,10 @@
       </metro>
     </location>
     <price>
-      <value>18946659</value>
+      <value>18946674</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22290187</old-price>
+    <old-price>22290205</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1638,7 +1638,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401659</url>
     <location>
       <country>Россия</country>
@@ -1650,10 +1650,10 @@
       </metro>
     </location>
     <price>
-      <value>18955786</value>
+      <value>18955791</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22300925</old-price>
+    <old-price>22300931</old-price>
     <area>
       <value>39.51</value>
       <unit>кв.м</unit>
@@ -1681,7 +1681,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401674</url>
     <location>
       <country>Россия</country>
@@ -1693,10 +1693,10 @@
       </metro>
     </location>
     <price>
-      <value>19069131</value>
+      <value>19069145</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22434271</old-price>
+    <old-price>22434289</old-price>
     <area>
       <value>39.51</value>
       <unit>кв.м</unit>
@@ -1724,7 +1724,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401880</url>
     <location>
       <country>Россия</country>
@@ -1736,10 +1736,10 @@
       </metro>
     </location>
     <price>
-      <value>19095260</value>
+      <value>19095245</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22465012</old-price>
+    <old-price>22464994</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1767,7 +1767,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401679</url>
     <location>
       <country>Россия</country>
@@ -1779,10 +1779,10 @@
       </metro>
     </location>
     <price>
-      <value>19106912</value>
+      <value>19106917</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22478720</old-price>
+    <old-price>22478726</old-price>
     <area>
       <value>39.51</value>
       <unit>кв.м</unit>
@@ -1810,7 +1810,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401887</url>
     <location>
       <country>Россия</country>
@@ -1822,10 +1822,10 @@
       </metro>
     </location>
     <price>
-      <value>19133472</value>
+      <value>19133487</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22509967</old-price>
+    <old-price>22509985</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1853,7 +1853,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401894</url>
     <location>
       <country>Россия</country>
@@ -1865,10 +1865,10 @@
       </metro>
     </location>
     <price>
-      <value>19171684</value>
+      <value>19171689</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22554922</old-price>
+    <old-price>22554928</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1896,7 +1896,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401908</url>
     <location>
       <country>Россия</country>
@@ -1908,10 +1908,10 @@
       </metro>
     </location>
     <price>
-      <value>19248107</value>
+      <value>19248092</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22644832</old-price>
+    <old-price>22644814</old-price>
     <area>
       <value>39.96</value>
       <unit>кв.м</unit>
@@ -1939,7 +1939,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401850</url>
     <location>
       <country>Россия</country>
@@ -1951,10 +1951,10 @@
       </metro>
     </location>
     <price>
-      <value>19538575</value>
+      <value>19538559</value>
       <currency>RUR</currency>
     </price>
-    <old-price>22986559</old-price>
+    <old-price>22986540</old-price>
     <area>
       <value>43.81</value>
       <unit>кв.м</unit>
@@ -1978,54 +1978,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401642">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401642</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>19555530</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>23006506</old-price>
-    <area>
-      <value>42.58</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/527477c6ba5ef225f38c7e5052420eab4fb01bce.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/ac1325c95aa6779f056170abac7fa849f932e24d.svg</image>
-    <description>1-комн. квартира, 42.58 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401777">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401777</url>
     <location>
       <country>Россия</country>
@@ -2037,10 +1994,10 @@
       </metro>
     </location>
     <price>
-      <value>19625330</value>
+      <value>19625321</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23088623</old-price>
+    <old-price>23088613</old-price>
     <area>
       <value>35.27</value>
       <unit>кв.м</unit>
@@ -2068,7 +2025,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401857</url>
     <location>
       <country>Россия</country>
@@ -2080,10 +2037,10 @@
       </metro>
     </location>
     <price>
-      <value>19724767</value>
+      <value>19724751</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23205609</old-price>
+    <old-price>23205590</old-price>
     <area>
       <value>43.81</value>
       <unit>кв.м</unit>
@@ -2111,7 +2068,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401846</url>
     <location>
       <country>Россия</country>
@@ -2123,10 +2080,10 @@
       </metro>
     </location>
     <price>
-      <value>19733963</value>
+      <value>19733980</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23216428</old-price>
+    <old-price>23216448</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2150,12 +2107,12 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401647">
+  <offer internal-id="401642">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401647</url>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401642</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -2166,17 +2123,17 @@
       </metro>
     </location>
     <price>
-      <value>19741019</value>
+      <value>19751414</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23224728</old-price>
+    <old-price>23236957</old-price>
     <area>
       <value>42.58</value>
       <unit>кв.м</unit>
     </area>
     <rooms>1</rooms>
     <rooms-offered>1</rooms-offered>
-    <floor>3</floor>
+    <floor>2</floor>
     <floors-total>12</floors-total>
     <building-name>ЖК «Галерная гавань», корпус 3</building-name>
     <building-type>монолитный</building-type>
@@ -2184,9 +2141,9 @@
     <ready-quarter>3</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e29d6fa9fd18dac1a9cb67e2f167c00d099cde07.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5b6a922ca6b1a66dba7871e1ad9e7b74dbc85bdd.svg</image>
-    <description>1-комн. квартира, 42.58 кв.м, Этаж 3/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/527477c6ba5ef225f38c7e5052420eab4fb01bce.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/ac1325c95aa6779f056170abac7fa849f932e24d.svg</image>
+    <description>1-комн. квартира, 42.58 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -2197,7 +2154,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401864</url>
     <location>
       <country>Россия</country>
@@ -2209,10 +2166,10 @@
       </metro>
     </location>
     <price>
-      <value>19766661</value>
+      <value>19766677</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23254895</old-price>
+    <old-price>23254914</old-price>
     <area>
       <value>43.81</value>
       <unit>кв.м</unit>
@@ -2240,7 +2197,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401781</url>
     <location>
       <country>Россия</country>
@@ -2282,7 +2239,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401871</url>
     <location>
       <country>Россия</country>
@@ -2294,10 +2251,10 @@
       </metro>
     </location>
     <price>
-      <value>19803899</value>
+      <value>19803916</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23298705</old-price>
+    <old-price>23298724</old-price>
     <area>
       <value>43.81</value>
       <unit>кв.м</unit>
@@ -2325,7 +2282,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401789</url>
     <location>
       <country>Россия</country>
@@ -2367,7 +2324,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401853</url>
     <location>
       <country>Россия</country>
@@ -2379,10 +2336,10 @@
       </metro>
     </location>
     <price>
-      <value>19927126</value>
+      <value>19927143</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23443678</old-price>
+    <old-price>23443698</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2410,7 +2367,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401892</url>
     <location>
       <country>Россия</country>
@@ -2422,10 +2379,10 @@
       </metro>
     </location>
     <price>
-      <value>19934234</value>
+      <value>19934250</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23452040</old-price>
+    <old-price>23452059</old-price>
     <area>
       <value>43.81</value>
       <unit>кв.м</unit>
@@ -2449,11 +2406,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401647">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401647</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>19936892</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>23455167</old-price>
+    <area>
+      <value>42.58</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>3</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e29d6fa9fd18dac1a9cb67e2f167c00d099cde07.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5b6a922ca6b1a66dba7871e1ad9e7b74dbc85bdd.svg</image>
+    <description>1-комн. квартира, 42.58 кв.м, Этаж 3/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401860">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401860</url>
     <location>
       <country>Россия</country>
@@ -2465,10 +2465,10 @@
       </metro>
     </location>
     <price>
-      <value>19970587</value>
+      <value>19970593</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23494809</old-price>
+    <old-price>23494816</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2496,7 +2496,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401867</url>
     <location>
       <country>Россия</country>
@@ -2508,10 +2508,10 @@
       </metro>
     </location>
     <price>
-      <value>20014049</value>
+      <value>20014043</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23545940</old-price>
+    <old-price>23545933</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2539,7 +2539,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401888</url>
     <location>
       <country>Россия</country>
@@ -2551,10 +2551,10 @@
       </metro>
     </location>
     <price>
-      <value>20144434</value>
+      <value>20144439</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23699334</old-price>
+    <old-price>23699341</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2582,7 +2582,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401895</url>
     <location>
       <country>Россия</country>
@@ -2594,10 +2594,10 @@
       </metro>
     </location>
     <price>
-      <value>20187895</value>
+      <value>20187890</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23750465</old-price>
+    <old-price>23750458</old-price>
     <area>
       <value>45.45</value>
       <unit>кв.м</unit>
@@ -2625,7 +2625,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401701</url>
     <location>
       <country>Россия</country>
@@ -2637,10 +2637,10 @@
       </metro>
     </location>
     <price>
-      <value>20201579</value>
+      <value>20402315</value>
       <currency>RUR</currency>
     </price>
-    <old-price>23766564</old-price>
+    <old-price>24002724</old-price>
     <area>
       <value>47.79</value>
       <unit>кв.м</unit>
@@ -2668,7 +2668,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401715</url>
     <location>
       <country>Россия</country>
@@ -2680,10 +2680,10 @@
       </metro>
     </location>
     <price>
-      <value>20455464</value>
+      <value>20660955</value>
       <currency>RUR</currency>
     </price>
-    <old-price>24065251</old-price>
+    <old-price>24307006</old-price>
     <area>
       <value>47.79</value>
       <unit>кв.м</unit>
@@ -2711,7 +2711,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401722</url>
     <location>
       <country>Россия</country>
@@ -2723,10 +2723,10 @@
       </metro>
     </location>
     <price>
-      <value>20496085</value>
+      <value>20701576</value>
       <currency>RUR</currency>
     </price>
-    <old-price>24113041</old-price>
+    <old-price>24354796</old-price>
     <area>
       <value>47.79</value>
       <unit>кв.м</unit>
@@ -2754,7 +2754,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401736</url>
     <location>
       <country>Россия</country>
@@ -2766,10 +2766,10 @@
       </metro>
     </location>
     <price>
-      <value>20587483</value>
+      <value>20792998</value>
       <currency>RUR</currency>
     </price>
-    <old-price>24220569</old-price>
+    <old-price>24462351</old-price>
     <area>
       <value>47.79</value>
       <unit>кв.м</unit>
@@ -2797,7 +2797,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401657</url>
     <location>
       <country>Россия</country>
@@ -2809,10 +2809,10 @@
       </metro>
     </location>
     <price>
-      <value>21261125</value>
+      <value>21474030</value>
       <currency>RUR</currency>
     </price>
-    <old-price>25013088</old-price>
+    <old-price>25263565</old-price>
     <area>
       <value>42.58</value>
       <unit>кв.м</unit>
@@ -2840,7 +2840,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401672</url>
     <location>
       <country>Россия</country>
@@ -2852,10 +2852,10 @@
       </metro>
     </location>
     <price>
-      <value>21709013</value>
+      <value>21926187</value>
       <currency>RUR</currency>
     </price>
-    <old-price>25540016</old-price>
+    <old-price>25795515</old-price>
     <area>
       <value>42.58</value>
       <unit>кв.м</unit>
@@ -2883,7 +2883,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401566</url>
     <location>
       <country>Россия</country>
@@ -2895,10 +2895,10 @@
       </metro>
     </location>
     <price>
-      <value>23468848</value>
+      <value>23706089</value>
       <currency>RUR</currency>
     </price>
-    <old-price>27610410</old-price>
+    <old-price>27889517</old-price>
     <area>
       <value>53.92</value>
       <unit>кв.м</unit>
@@ -2926,7 +2926,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401851</url>
     <location>
       <country>Россия</country>
@@ -2938,10 +2938,10 @@
       </metro>
     </location>
     <price>
-      <value>23715475</value>
+      <value>23715498</value>
       <currency>RUR</currency>
     </price>
-    <old-price>27900559</old-price>
+    <old-price>27900586</old-price>
     <area>
       <value>60.35</value>
       <unit>кв.м</unit>
@@ -2969,7 +2969,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401774</url>
     <location>
       <country>Россия</country>
@@ -2981,10 +2981,10 @@
       </metro>
     </location>
     <price>
-      <value>23954830</value>
+      <value>23954850</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28182153</old-price>
+    <old-price>28182177</old-price>
     <area>
       <value>54.06</value>
       <unit>кв.м</unit>
@@ -3012,7 +3012,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401858</url>
     <location>
       <country>Россия</country>
@@ -3024,10 +3024,10 @@
       </metro>
     </location>
     <price>
-      <value>23978375</value>
+      <value>23978382</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28209853</old-price>
+    <old-price>28209862</old-price>
     <area>
       <value>60.35</value>
       <unit>кв.м</unit>
@@ -3055,7 +3055,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401872</url>
     <location>
       <country>Россия</country>
@@ -3067,10 +3067,10 @@
       </metro>
     </location>
     <price>
-      <value>24093794</value>
+      <value>24093771</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28345640</old-price>
+    <old-price>28345614</old-price>
     <area>
       <value>60.35</value>
       <unit>кв.м</unit>
@@ -3098,7 +3098,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401778</url>
     <location>
       <country>Россия</country>
@@ -3110,10 +3110,10 @@
       </metro>
     </location>
     <price>
-      <value>24184585</value>
+      <value>24184605</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28452453</old-price>
+    <old-price>28452477</old-price>
     <area>
       <value>54.06</value>
       <unit>кв.м</unit>
@@ -3141,7 +3141,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401786</url>
     <location>
       <country>Россия</country>
@@ -3153,10 +3153,10 @@
       </metro>
     </location>
     <price>
-      <value>24287975</value>
+      <value>24287968</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28574088</old-price>
+    <old-price>28574080</old-price>
     <area>
       <value>54.06</value>
       <unit>кв.м</unit>
@@ -3180,54 +3180,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401921">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401921</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>24303532</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>28592390</old-price>
-    <area>
-      <value>60.25</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/7ea11b3b3e0f3d7e9b6d25286ebac3f663b4162d.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
-    <description>2-комн. квартира, 60.25 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401900">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401900</url>
     <location>
       <country>Россия</country>
@@ -3239,10 +3196,10 @@
       </metro>
     </location>
     <price>
-      <value>24324633</value>
+      <value>24324610</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28617215</old-price>
+    <old-price>28617189</old-price>
     <area>
       <value>60.35</value>
       <unit>кв.м</unit>
@@ -3270,7 +3227,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401641</url>
     <location>
       <country>Россия</country>
@@ -3282,10 +3239,10 @@
       </metro>
     </location>
     <price>
-      <value>24333867</value>
+      <value>24333890</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28628079</old-price>
+    <old-price>28628106</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -3313,7 +3270,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401790</url>
     <location>
       <country>Россия</country>
@@ -3325,10 +3282,10 @@
       </metro>
     </location>
     <price>
-      <value>24489011</value>
+      <value>24489017</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28810601</old-price>
+    <old-price>28810609</old-price>
     <area>
       <value>54.06</value>
       <unit>кв.м</unit>
@@ -3352,12 +3309,12 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401926">
+  <offer internal-id="401921">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401926</url>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401921</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -3368,17 +3325,17 @@
       </metro>
     </location>
     <price>
-      <value>24565996</value>
+      <value>24544524</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28901171</old-price>
+    <old-price>28875911</old-price>
     <area>
       <value>60.25</value>
       <unit>кв.м</unit>
     </area>
     <rooms>2</rooms>
     <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
+    <floor>2</floor>
     <floors-total>12</floors-total>
     <building-name>ЖК «Галерная гавань», корпус 1</building-name>
     <building-type>монолитный</building-type>
@@ -3386,9 +3343,9 @@
     <ready-quarter>3</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/35984a850107311a28c214a56234f83316c0db88.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
-    <description>2-комн. квартира, 60.25 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/7ea11b3b3e0f3d7e9b6d25286ebac3f663b4162d.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
+    <description>2-комн. квартира, 60.25 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -3399,7 +3356,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401646</url>
     <location>
       <country>Россия</country>
@@ -3411,10 +3368,10 @@
       </metro>
     </location>
     <price>
-      <value>24596474</value>
+      <value>24596498</value>
       <currency>RUR</currency>
     </price>
-    <old-price>28937029</old-price>
+    <old-price>28937056</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -3438,54 +3395,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401608">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401608</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>24649022</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>28998850</old-price>
-    <area>
-      <value>53.92</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>8</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2b4ef4b857341544ac72cb08eeb82d861c1e2a2d.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/48b8835484894d685354b05ba5e79ba56ec63a85.svg</image>
-    <description>2-комн. квартира, 53.92 кв.м, Этаж 8/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401922">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401922</url>
     <location>
       <country>Россия</country>
@@ -3497,10 +3411,10 @@
       </metro>
     </location>
     <price>
-      <value>24741322</value>
+      <value>24741330</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29107438</old-price>
+    <old-price>29107447</old-price>
     <area>
       <value>62.74</value>
       <unit>кв.м</unit>
@@ -3528,7 +3442,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401567</url>
     <location>
       <country>Россия</country>
@@ -3540,10 +3454,10 @@
       </metro>
     </location>
     <price>
-      <value>24781054</value>
+      <value>24781078</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29154181</old-price>
+    <old-price>29154209</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -3567,11 +3481,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401926">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401926</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>24812998</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>29191762</old-price>
+    <area>
+      <value>60.25</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/35984a850107311a28c214a56234f83316c0db88.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
+    <description>2-комн. квартира, 60.25 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401698">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401698</url>
     <location>
       <country>Россия</country>
@@ -3583,10 +3540,10 @@
       </metro>
     </location>
     <price>
-      <value>24824467</value>
+      <value>24824491</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29205256</old-price>
+    <old-price>29205284</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -3610,11 +3567,97 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401931">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401931</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>24870657</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>29259597</old-price>
+    <area>
+      <value>60.25</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>4</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/941093939395c1139c33748a6a7bbe44eb53589c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/87da814e13d8ffb3e89840b52d4ca2e090bc76c6.svg</image>
+    <description>2-комн. квартира, 60.25 кв.м, Этаж 4/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="401608">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401608</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>24897074</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>29290676</old-price>
+    <area>
+      <value>53.92</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>8</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2b4ef4b857341544ac72cb08eeb82d861c1e2a2d.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/48b8835484894d685354b05ba5e79ba56ec63a85.svg</image>
+    <description>2-комн. квартира, 53.92 кв.м, Этаж 8/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401640">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401640</url>
     <location>
       <country>Россия</country>
@@ -3626,10 +3669,10 @@
       </metro>
     </location>
     <price>
-      <value>24905555</value>
+      <value>24905547</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29300653</old-price>
+    <old-price>29300643</old-price>
     <area>
       <value>64.53</value>
       <unit>кв.м</unit>
@@ -3653,54 +3696,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401615">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401615</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>24906827</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>29302150</old-price>
-    <area>
-      <value>53.92</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>9</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/f4876a5e25cb1897c8272fe8e77badaab8e48469.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1104d6385e03dc72519821f7f0061f17cfae07d6.svg</image>
-    <description>2-комн. квартира, 53.92 кв.м, Этаж 9/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401927">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401927</url>
     <location>
       <country>Россия</country>
@@ -3712,10 +3712,10 @@
       </metro>
     </location>
     <price>
-      <value>25007967</value>
+      <value>25007975</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29421138</old-price>
+    <old-price>29421147</old-price>
     <area>
       <value>62.74</value>
       <unit>кв.м</unit>
@@ -3743,7 +3743,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401574</url>
     <location>
       <country>Россия</country>
@@ -3755,10 +3755,10 @@
       </metro>
     </location>
     <price>
-      <value>25047912</value>
+      <value>25047935</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29468131</old-price>
+    <old-price>29468159</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -3786,7 +3786,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401932</url>
     <location>
       <country>Россия</country>
@@ -3798,10 +3798,10 @@
       </metro>
     </location>
     <price>
-      <value>25067963</value>
+      <value>25067955</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29491721</old-price>
+    <old-price>29491712</old-price>
     <area>
       <value>62.74</value>
       <unit>кв.м</unit>
@@ -3829,7 +3829,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401705</url>
     <location>
       <country>Россия</country>
@@ -3841,10 +3841,10 @@
       </metro>
     </location>
     <price>
-      <value>25091792</value>
+      <value>25091816</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29519756</old-price>
+    <old-price>29519784</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -3872,7 +3872,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401937</url>
     <location>
       <country>Россия</country>
@@ -3884,10 +3884,10 @@
       </metro>
     </location>
     <price>
-      <value>25127958</value>
+      <value>25127934</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29562303</old-price>
+    <old-price>29562276</old-price>
     <area>
       <value>62.74</value>
       <unit>кв.м</unit>
@@ -3915,7 +3915,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401712</url>
     <location>
       <country>Россия</country>
@@ -3927,10 +3927,10 @@
       </metro>
     </location>
     <price>
-      <value>25151940</value>
+      <value>25151948</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29590518</old-price>
+    <old-price>29590528</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -3954,11 +3954,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401615">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401615</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>25154866</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>29593960</old-price>
+    <area>
+      <value>53.92</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>9</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/f4876a5e25cb1897c8272fe8e77badaab8e48469.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1104d6385e03dc72519821f7f0061f17cfae07d6.svg</image>
+    <description>2-комн. квартира, 53.92 кв.м, Этаж 9/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401772">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401772</url>
     <location>
       <country>Россия</country>
@@ -3970,10 +4013,10 @@
       </metro>
     </location>
     <price>
-      <value>25173051</value>
+      <value>25173059</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29615355</old-price>
+    <old-price>29615364</old-price>
     <area>
       <value>62.16</value>
       <unit>кв.м</unit>
@@ -4001,7 +4044,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401650</url>
     <location>
       <country>Россия</country>
@@ -4013,10 +4056,10 @@
       </metro>
     </location>
     <price>
-      <value>25248370</value>
+      <value>25248394</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29703965</old-price>
+    <old-price>29703994</old-price>
     <area>
       <value>64.53</value>
       <unit>кв.м</unit>
@@ -4044,7 +4087,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401952</url>
     <location>
       <country>Россия</country>
@@ -4056,10 +4099,10 @@
       </metro>
     </location>
     <price>
-      <value>25301277</value>
+      <value>25301285</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29766208</old-price>
+    <old-price>29766217</old-price>
     <area>
       <value>62.74</value>
       <unit>кв.м</unit>
@@ -4083,11 +4126,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401951">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401951</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>25395194</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>29876699</old-price>
+    <area>
+      <value>60.25</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>8</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8480ec740fe06d206c91e0178721781edaaf0fe4.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/293f0e54503a1078e7dee8d669c02e0d6894fd9c.svg</image>
+    <description>2-комн. квартира, 60.25 кв.м, Этаж 8/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401776">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401776</url>
     <location>
       <country>Россия</country>
@@ -4099,10 +4185,10 @@
       </metro>
     </location>
     <price>
-      <value>25437231</value>
+      <value>25437239</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29926155</old-price>
+    <old-price>29926164</old-price>
     <area>
       <value>62.16</value>
       <unit>кв.м</unit>
@@ -4130,7 +4216,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401780</url>
     <location>
       <country>Россия</country>
@@ -4142,10 +4228,10 @@
       </metro>
     </location>
     <price>
-      <value>25490067</value>
+      <value>25490075</value>
       <currency>RUR</currency>
     </price>
-    <old-price>29988315</old-price>
+    <old-price>29988324</old-price>
     <area>
       <value>62.16</value>
       <unit>кв.м</unit>
@@ -4173,7 +4259,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401784</url>
     <location>
       <country>Россия</country>
@@ -4185,10 +4271,10 @@
       </metro>
     </location>
     <price>
-      <value>25549508</value>
+      <value>25549500</value>
       <currency>RUR</currency>
     </price>
-    <old-price>30058245</old-price>
+    <old-price>30058235</old-price>
     <area>
       <value>62.16</value>
       <unit>кв.м</unit>
@@ -4216,7 +4302,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401656</url>
     <location>
       <country>Россия</country>
@@ -4228,10 +4314,10 @@
       </metro>
     </location>
     <price>
-      <value>25784773</value>
+      <value>25784781</value>
       <currency>RUR</currency>
     </price>
-    <old-price>30335028</old-price>
+    <old-price>30335037</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -4259,7 +4345,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401788</url>
     <location>
       <country>Россия</country>
@@ -4271,10 +4357,10 @@
       </metro>
     </location>
     <price>
-      <value>25787270</value>
+      <value>25787262</value>
       <currency>RUR</currency>
     </price>
-    <old-price>30337965</old-price>
+    <old-price>30337955</old-price>
     <area>
       <value>62.16</value>
       <unit>кв.м</unit>
@@ -4298,54 +4384,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401849">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401849</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>26026115</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>30618959</old-price>
-    <area>
-      <value>60.85</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/f93e79003a736fb46af49c227fd50ea9f8d4a9c2.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
-    <description>2-комн. квартира, 60.85 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401666">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401666</url>
     <location>
       <country>Россия</country>
@@ -4357,10 +4400,10 @@
       </metro>
     </location>
     <price>
-      <value>26132728</value>
+      <value>26132721</value>
       <currency>RUR</currency>
     </price>
-    <old-price>30744386</old-price>
+    <old-price>30744377</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -4384,11 +4427,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401849">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401849</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>26287747</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>30926761</old-price>
+    <area>
+      <value>60.85</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>2</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/f93e79003a736fb46af49c227fd50ea9f8d4a9c2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
+    <description>2-комн. квартира, 60.85 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401665">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401665</url>
     <location>
       <country>Россия</country>
@@ -4400,10 +4486,10 @@
       </metro>
     </location>
     <price>
-      <value>26290530</value>
+      <value>26290554</value>
       <currency>RUR</currency>
     </price>
-    <old-price>30930035</old-price>
+    <old-price>30930064</old-price>
     <area>
       <value>64.53</value>
       <unit>кв.м</unit>
@@ -4431,7 +4517,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401588</url>
     <location>
       <country>Россия</country>
@@ -4443,10 +4529,10 @@
       </metro>
     </location>
     <price>
-      <value>26382199</value>
+      <value>26382223</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31037881</old-price>
+    <old-price>31037909</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -4470,54 +4556,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401847">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401847</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>26423865</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>31086900</old-price>
-    <area>
-      <value>62.4</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d103165e565a5fdd2b54b898f33afa4b0222910d.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
-    <description>2-комн. квартира, 62.4 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401671">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401671</url>
     <location>
       <country>Россия</country>
@@ -4529,10 +4572,10 @@
       </metro>
     </location>
     <price>
-      <value>26428162</value>
+      <value>26428139</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31091955</old-price>
+    <old-price>31091928</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -4560,7 +4603,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401719</url>
     <location>
       <country>Россия</country>
@@ -4572,10 +4615,10 @@
       </metro>
     </location>
     <price>
-      <value>26428417</value>
+      <value>26428441</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31092256</old-price>
+    <old-price>31092284</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -4599,11 +4642,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401847">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401847</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>26685921</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>31395201</old-price>
+    <area>
+      <value>62.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>2</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d103165e565a5fdd2b54b898f33afa4b0222910d.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
+    <description>2-комн. квартира, 62.4 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401676">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401676</url>
     <location>
       <country>Россия</country>
@@ -4615,10 +4701,10 @@
       </metro>
     </location>
     <price>
-      <value>26717030</value>
+      <value>26717007</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31431800</old-price>
+    <old-price>31431773</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -4646,7 +4732,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401602</url>
     <location>
       <country>Россия</country>
@@ -4658,10 +4744,10 @@
       </metro>
     </location>
     <price>
-      <value>26735785</value>
+      <value>26735793</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31453865</old-price>
+    <old-price>31453874</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -4689,7 +4775,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401733</url>
     <location>
       <country>Россия</country>
@@ -4701,10 +4787,10 @@
       </metro>
     </location>
     <price>
-      <value>26782623</value>
+      <value>26782631</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31508968</old-price>
+    <old-price>31508978</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -4732,7 +4818,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401675</url>
     <location>
       <country>Россия</country>
@@ -4744,10 +4830,10 @@
       </metro>
     </location>
     <price>
-      <value>26907598</value>
+      <value>26907590</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31655998</old-price>
+    <old-price>31655988</old-price>
     <area>
       <value>64.53</value>
       <unit>кв.м</unit>
@@ -4771,97 +4857,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401863">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401863</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>26924793</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>31676228</old-price>
-    <area>
-      <value>60.85</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>4</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/b4c9151cbafa1cec82938c84ac681f86548c1287.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/87da814e13d8ffb3e89840b52d4ca2e090bc76c6.svg</image>
-    <description>2-комн. квартира, 60.85 кв.м, Этаж 4/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="401854">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401854</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>26980785</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>31742100</old-price>
-    <area>
-      <value>62.4</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e6c4ec3d8a5daf29928616c36a1d74fe5882e8d3.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
-    <description>2-комн. квартира, 62.4 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401609">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401609</url>
     <location>
       <country>Россия</country>
@@ -4873,10 +4873,10 @@
       </metro>
     </location>
     <price>
-      <value>27036000</value>
+      <value>27035992</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31807059</old-price>
+    <old-price>31807050</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -4904,7 +4904,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401740</url>
     <location>
       <country>Россия</country>
@@ -4916,10 +4916,10 @@
       </metro>
     </location>
     <price>
-      <value>27083364</value>
+      <value>27083356</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31862781</old-price>
+    <old-price>31862772</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -4943,11 +4943,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401863">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401863</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>27192526</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>31991207</old-price>
+    <area>
+      <value>60.85</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>4</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/b4c9151cbafa1cec82938c84ac681f86548c1287.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/87da814e13d8ffb3e89840b52d4ca2e090bc76c6.svg</image>
+    <description>2-комн. квартира, 60.85 кв.м, Этаж 4/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401563">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401563</url>
     <location>
       <country>Россия</country>
@@ -4959,10 +5002,10 @@
       </metro>
     </location>
     <price>
-      <value>27195311</value>
+      <value>27195302</value>
       <currency>RUR</currency>
     </price>
-    <old-price>31994484</old-price>
+    <old-price>31994473</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -4986,11 +5029,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401854">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401854</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>27249081</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>32057743</old-price>
+    <area>
+      <value>62.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e6c4ec3d8a5daf29928616c36a1d74fe5882e8d3.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
+    <description>2-комн. квартира, 62.4 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401686">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401686</url>
     <location>
       <country>Россия</country>
@@ -5002,10 +5088,10 @@
       </metro>
     </location>
     <price>
-      <value>27301332</value>
+      <value>27301355</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32119214</old-price>
+    <old-price>32119241</old-price>
     <area>
       <value>61.79</value>
       <unit>кв.м</unit>
@@ -5033,7 +5119,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401616</url>
     <location>
       <country>Россия</country>
@@ -5045,10 +5131,10 @@
       </metro>
     </location>
     <price>
-      <value>27329543</value>
+      <value>27329535</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32152404</old-price>
+    <old-price>32152395</old-price>
     <area>
       <value>62.79</value>
       <unit>кв.м</unit>
@@ -5076,7 +5162,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401747</url>
     <location>
       <country>Россия</country>
@@ -5088,10 +5174,10 @@
       </metro>
     </location>
     <price>
-      <value>27377421</value>
+      <value>27377413</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32208731</old-price>
+    <old-price>32208722</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -5119,7 +5205,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401570</url>
     <location>
       <country>Россия</country>
@@ -5131,10 +5217,10 @@
       </metro>
     </location>
     <price>
-      <value>27505009</value>
+      <value>27505000</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32358834</old-price>
+    <old-price>32358823</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5162,7 +5248,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401685</url>
     <location>
       <country>Россия</country>
@@ -5174,10 +5260,10 @@
       </metro>
     </location>
     <price>
-      <value>27510953</value>
+      <value>27510945</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32365828</old-price>
+    <old-price>32365818</old-price>
     <area>
       <value>64.53</value>
       <unit>кв.м</unit>
@@ -5205,7 +5291,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401577</url>
     <location>
       <country>Россия</country>
@@ -5217,10 +5303,10 @@
       </metro>
     </location>
     <price>
-      <value>27574691</value>
+      <value>27574663</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32440813</old-price>
+    <old-price>32440780</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5248,7 +5334,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401584</url>
     <location>
       <country>Россия</country>
@@ -5260,10 +5346,10 @@
       </metro>
     </location>
     <price>
-      <value>27644373</value>
+      <value>27644400</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32522791</old-price>
+    <old-price>32522824</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5291,7 +5377,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401598</url>
     <location>
       <country>Россия</country>
@@ -5303,10 +5389,10 @@
       </metro>
     </location>
     <price>
-      <value>27775994</value>
+      <value>27776003</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32677640</old-price>
+    <old-price>32677651</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5334,7 +5420,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401605</url>
     <location>
       <country>Россия</country>
@@ -5346,10 +5432,10 @@
       </metro>
     </location>
     <price>
-      <value>27845676</value>
+      <value>27845667</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32759619</old-price>
+    <old-price>32759608</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5377,7 +5463,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401761</url>
     <location>
       <country>Россия</country>
@@ -5389,10 +5475,10 @@
       </metro>
     </location>
     <price>
-      <value>27972219</value>
+      <value>27972196</value>
       <currency>RUR</currency>
     </price>
-    <old-price>32908493</old-price>
+    <old-price>32908466</old-price>
     <area>
       <value>62.9</value>
       <unit>кв.м</unit>
@@ -5420,7 +5506,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401626</url>
     <location>
       <country>Россия</country>
@@ -5432,10 +5518,10 @@
       </metro>
     </location>
     <price>
-      <value>28054722</value>
+      <value>28054731</value>
       <currency>RUR</currency>
     </price>
-    <old-price>33005555</old-price>
+    <old-price>33005566</old-price>
     <area>
       <value>72.87</value>
       <unit>кв.м</unit>
@@ -5463,7 +5549,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401700</url>
     <location>
       <country>Россия</country>
@@ -5475,10 +5561,10 @@
       </metro>
     </location>
     <price>
-      <value>28372921</value>
+      <value>28372949</value>
       <currency>RUR</currency>
     </price>
-    <old-price>33379907</old-price>
+    <old-price>33379940</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5506,7 +5592,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401707</url>
     <location>
       <country>Россия</country>
@@ -5518,10 +5604,10 @@
       </metro>
     </location>
     <price>
-      <value>28686911</value>
+      <value>28686939</value>
       <currency>RUR</currency>
     </price>
-    <old-price>33749307</old-price>
+    <old-price>33749340</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5549,7 +5635,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401714</url>
     <location>
       <country>Россия</country>
@@ -5561,10 +5647,10 @@
       </metro>
     </location>
     <price>
-      <value>28757559</value>
+      <value>28757568</value>
       <currency>RUR</currency>
     </price>
-    <old-price>33832422</old-price>
+    <old-price>33832433</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5592,7 +5678,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401721</url>
     <location>
       <country>Россия</country>
@@ -5604,10 +5690,10 @@
       </metro>
     </location>
     <price>
-      <value>28828206</value>
+      <value>28828197</value>
       <currency>RUR</currency>
     </price>
-    <old-price>33915537</old-price>
+    <old-price>33915526</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5635,7 +5721,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401735</url>
     <location>
       <country>Россия</country>
@@ -5647,10 +5733,10 @@
       </metro>
     </location>
     <price>
-      <value>29566083</value>
+      <value>29566111</value>
       <currency>RUR</currency>
     </price>
-    <old-price>34783627</old-price>
+    <old-price>34783660</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5678,7 +5764,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401742</url>
     <location>
       <country>Россия</country>
@@ -5690,10 +5776,10 @@
       </metro>
     </location>
     <price>
-      <value>29919322</value>
+      <value>29919331</value>
       <currency>RUR</currency>
     </price>
-    <old-price>35199202</old-price>
+    <old-price>35199213</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5721,7 +5807,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401699</url>
     <location>
       <country>Россия</country>
@@ -5733,10 +5819,10 @@
       </metro>
     </location>
     <price>
-      <value>30097506</value>
+      <value>30097515</value>
       <currency>RUR</currency>
     </price>
-    <old-price>35408830</old-price>
+    <old-price>35408841</old-price>
     <area>
       <value>75.67</value>
       <unit>кв.м</unit>
@@ -5764,7 +5850,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401749</url>
     <location>
       <country>Россия</country>
@@ -5776,10 +5862,10 @@
       </metro>
     </location>
     <price>
-      <value>30264711</value>
+      <value>30264720</value>
       <currency>RUR</currency>
     </price>
-    <old-price>35605542</old-price>
+    <old-price>35605553</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -5807,7 +5893,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401796</url>
     <location>
       <country>Россия</country>
@@ -5819,10 +5905,10 @@
       </metro>
     </location>
     <price>
-      <value>30303739</value>
+      <value>30303748</value>
       <currency>RUR</currency>
     </price>
-    <old-price>35651458</old-price>
+    <old-price>35651469</old-price>
     <area>
       <value>76.27</value>
       <unit>кв.м</unit>
@@ -5846,97 +5932,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401919">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401919</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>30441975</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>35814089</old-price>
-    <area>
-      <value>68.47</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/fc190faad0c888e246cad3405e12d129b9c2c4a3.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
-    <description>2-комн. квартира, 68.47 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="401918">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401918</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>30568525</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>35962970</old-price>
-    <area>
-      <value>79.29</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9dc647a4efa073fedcf617bf6e5369dd528fc95c.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
-    <description>2-комн. квартира, 79.29 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401801">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401801</url>
     <location>
       <country>Россия</country>
@@ -5948,10 +5948,10 @@
       </metro>
     </location>
     <price>
-      <value>30627886</value>
+      <value>30627896</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36032808</old-price>
+    <old-price>36032819</old-price>
     <area>
       <value>76.27</value>
       <unit>кв.м</unit>
@@ -5979,7 +5979,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401806</url>
     <location>
       <country>Россия</country>
@@ -5991,10 +5991,10 @@
       </metro>
     </location>
     <price>
-      <value>30700820</value>
+      <value>30700810</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36118611</old-price>
+    <old-price>36118600</old-price>
     <area>
       <value>76.27</value>
       <unit>кв.м</unit>
@@ -6018,11 +6018,97 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401918">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401918</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>30719166</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>36140195</old-price>
+    <area>
+      <value>79.29</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>2</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9dc647a4efa073fedcf617bf6e5369dd528fc95c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
+    <description>2-комн. квартира, 79.29 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="401919">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401919</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>30743235</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>36168512</old-price>
+    <area>
+      <value>68.47</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>2</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/fc190faad0c888e246cad3405e12d129b9c2c4a3.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/6032c1881b22ced8bb6eace6850ea980f6feda8d.svg</image>
+    <description>2-комн. квартира, 68.47 кв.м, Этаж 2/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401794">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401794</url>
     <location>
       <country>Россия</country>
@@ -6034,10 +6120,10 @@
       </metro>
     </location>
     <price>
-      <value>30908562</value>
+      <value>30908552</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36363015</old-price>
+    <old-price>36363003</old-price>
     <area>
       <value>81.52</value>
       <unit>кв.м</unit>
@@ -6061,54 +6147,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401923">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401923</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>30913932</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>36369331</old-price>
-    <area>
-      <value>79.29</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c9a14811003f0c158597a924850ac4d5b55b61b.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
-    <description>2-комн. квартира, 79.29 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401763">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401763</url>
     <location>
       <country>Россия</country>
@@ -6120,10 +6163,10 @@
       </metro>
     </location>
     <price>
-      <value>30963338</value>
+      <value>30963329</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36427457</old-price>
+    <old-price>36427446</old-price>
     <area>
       <value>73.88</value>
       <unit>кв.м</unit>
@@ -6147,12 +6190,12 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401928">
+  <offer internal-id="401923">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401928</url>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401923</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6163,55 +6206,12 @@
       </metro>
     </location>
     <price>
-      <value>30989753</value>
+      <value>31064553</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36458533</old-price>
+    <old-price>36546533</old-price>
     <area>
       <value>79.29</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>4</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ea3caa7514357fe835a7cc5717a4900204bf1196.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/87da814e13d8ffb3e89840b52d4ca2e090bc76c6.svg</image>
-    <description>2-комн. квартира, 79.29 кв.м, Этаж 4/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
-  <offer internal-id="401924">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401924</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>31060345</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>36541583</old-price>
-    <area>
-      <value>68.47</value>
       <unit>кв.м</unit>
     </area>
     <rooms>2</rooms>
@@ -6224,9 +6224,9 @@
     <ready-quarter>3</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/39f4dd7c6c652c5636c9be69742d0d970d6c9adc.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c9a14811003f0c158597a924850ac4d5b55b61b.svg</image>
     <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
-    <description>2-комн. квартира, 68.47 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <description>2-комн. квартира, 79.29 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6237,7 +6237,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401793</url>
     <location>
       <country>Россия</country>
@@ -6249,10 +6249,10 @@
       </metro>
     </location>
     <price>
-      <value>31081046</value>
+      <value>31081015</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36565937</old-price>
+    <old-price>36565900</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6276,11 +6276,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401928">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401928</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>31148362</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>36645132</old-price>
+    <area>
+      <value>79.29</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>4</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ea3caa7514357fe835a7cc5717a4900204bf1196.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/87da814e13d8ffb3e89840b52d4ca2e090bc76c6.svg</image>
+    <description>2-комн. квартира, 79.29 кв.м, Этаж 4/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401799">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401799</url>
     <location>
       <country>Россия</country>
@@ -6292,10 +6335,10 @@
       </metro>
     </location>
     <price>
-      <value>31255022</value>
+      <value>31255012</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36770615</old-price>
+    <old-price>36770603</old-price>
     <area>
       <value>81.52</value>
       <unit>кв.м</unit>
@@ -6323,7 +6366,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401804</url>
     <location>
       <country>Россия</country>
@@ -6335,10 +6378,10 @@
       </metro>
     </location>
     <price>
-      <value>31332976</value>
+      <value>31332945</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36862325</old-price>
+    <old-price>36862289</old-price>
     <area>
       <value>81.52</value>
       <unit>кв.м</unit>
@@ -6362,11 +6405,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401924">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401924</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>31368434</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>36904041</old-price>
+    <area>
+      <value>68.47</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/39f4dd7c6c652c5636c9be69742d0d970d6c9adc.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/b078980b1c6a794f2c360dda12df025b0dfe1ad1.svg</image>
+    <description>2-комн. квартира, 68.47 кв.м, Этаж 3/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401798">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401798</url>
     <location>
       <country>Россия</country>
@@ -6378,10 +6464,10 @@
       </metro>
     </location>
     <price>
-      <value>31442296</value>
+      <value>31442265</value>
       <currency>RUR</currency>
     </price>
-    <old-price>36990937</old-price>
+    <old-price>36990900</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6409,7 +6495,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401803</url>
     <location>
       <country>Россия</country>
@@ -6421,10 +6507,10 @@
       </metro>
     </location>
     <price>
-      <value>31523578</value>
+      <value>31523610</value>
       <currency>RUR</currency>
     </price>
-    <old-price>37086562</old-price>
+    <old-price>37086600</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6452,7 +6538,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401808</url>
     <location>
       <country>Россия</country>
@@ -6464,10 +6550,10 @@
       </metro>
     </location>
     <price>
-      <value>31604859</value>
+      <value>31604870</value>
       <currency>RUR</currency>
     </price>
-    <old-price>37182187</old-price>
+    <old-price>37182200</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6495,7 +6581,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401933</url>
     <location>
       <country>Россия</country>
@@ -6507,10 +6593,10 @@
       </metro>
     </location>
     <price>
-      <value>32000700</value>
+      <value>32159310</value>
       <currency>RUR</currency>
     </price>
-    <old-price>37647883</old-price>
+    <old-price>37834482</old-price>
     <area>
       <value>79.29</value>
       <unit>кв.м</unit>
@@ -6538,7 +6624,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401720</url>
     <location>
       <country>Россия</country>
@@ -6550,10 +6636,10 @@
       </metro>
     </location>
     <price>
-      <value>32179849</value>
+      <value>32179878</value>
       <currency>RUR</currency>
     </price>
-    <old-price>37858646</old-price>
+    <old-price>37858680</old-price>
     <area>
       <value>75.67</value>
       <unit>кв.м</unit>
@@ -6581,7 +6667,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401818</url>
     <location>
       <country>Россия</country>
@@ -6593,10 +6679,10 @@
       </metro>
     </location>
     <price>
-      <value>32453796</value>
+      <value>32453765</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38180937</old-price>
+    <old-price>38180900</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6620,54 +6706,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401943">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401943</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>32455627</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>38183090</old-price>
-    <area>
-      <value>79.29</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>7</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/29b2a6c93693e8000289f900b0c809e7e21c59fa.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/c51db80416b84c3e7f3eaf283b5e49e2bf2dd6c4.svg</image>
-    <description>2-комн. квартира, 79.29 кв.м, Этаж 7/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401734">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401734</url>
     <location>
       <country>Россия</country>
@@ -6679,10 +6722,10 @@
       </metro>
     </location>
     <price>
-      <value>32605966</value>
+      <value>32605975</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38359960</old-price>
+    <old-price>38359971</old-price>
     <area>
       <value>75.67</value>
       <unit>кв.м</unit>
@@ -6706,11 +6749,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401943">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401943</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>32614197</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>38369643</old-price>
+    <area>
+      <value>79.29</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>7</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/29b2a6c93693e8000289f900b0c809e7e21c59fa.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/c51db80416b84c3e7f3eaf283b5e49e2bf2dd6c4.svg</image>
+    <description>2-комн. квартира, 79.29 кв.м, Этаж 7/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401823">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401823</url>
     <location>
       <country>Россия</country>
@@ -6722,10 +6808,10 @@
       </metro>
     </location>
     <price>
-      <value>32851171</value>
+      <value>32851140</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38648437</old-price>
+    <old-price>38648400</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6749,54 +6835,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401569">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401569</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>32914810</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>38723306</old-price>
-    <area>
-      <value>89.34</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>2</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ff40d7fe23be36942ba7fbab184e58354f163753.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/ac1325c95aa6779f056170abac7fa849f932e24d.svg</image>
-    <description>2-комн. квартира, 89.34 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401824">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401824</url>
     <location>
       <country>Россия</country>
@@ -6808,10 +6851,10 @@
       </metro>
     </location>
     <price>
-      <value>32944015</value>
+      <value>32944025</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38757665</old-price>
+    <old-price>38757676</old-price>
     <area>
       <value>81.52</value>
       <unit>кв.м</unit>
@@ -6839,7 +6882,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401741</url>
     <location>
       <country>Россия</country>
@@ -6851,10 +6894,10 @@
       </metro>
     </location>
     <price>
-      <value>32967763</value>
+      <value>32967754</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38785604</old-price>
+    <old-price>38785593</old-price>
     <area>
       <value>75.67</value>
       <unit>кв.м</unit>
@@ -6878,12 +6921,12 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401696">
+  <offer internal-id="401569">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401696</url>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401569</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -6894,16 +6937,16 @@
       </metro>
     </location>
     <price>
-      <value>33144796</value>
+      <value>33245379</value>
       <currency>RUR</currency>
     </price>
-    <old-price>38993878</old-price>
+    <old-price>39112211</old-price>
     <area>
-      <value>84.85</value>
+      <value>89.34</value>
       <unit>кв.м</unit>
     </area>
-    <rooms>3</rooms>
-    <rooms-offered>3</rooms-offered>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
     <floor>2</floor>
     <floors-total>12</floors-total>
     <building-name>ЖК «Галерная гавань», корпус 3</building-name>
@@ -6912,9 +6955,9 @@
     <ready-quarter>3</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/512f5c1608160bc7093cb9fdfec4fed1a01e1aa9.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ff40d7fe23be36942ba7fbab184e58354f163753.svg</image>
     <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/ac1325c95aa6779f056170abac7fa849f932e24d.svg</image>
-    <description>3-комн. квартира, 84.85 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <description>2-комн. квартира, 89.34 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -6925,7 +6968,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401828</url>
     <location>
       <country>Россия</country>
@@ -6937,10 +6980,10 @@
       </metro>
     </location>
     <price>
-      <value>33257578</value>
+      <value>33257610</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39126562</old-price>
+    <old-price>39126600</old-price>
     <area>
       <value>85.0</value>
       <unit>кв.м</unit>
@@ -6964,54 +7007,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401576">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401576</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>33294505</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>39170006</old-price>
-    <area>
-      <value>89.34</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c2ad6dfb5dfd9f16013a12af2ccac067a4f29182.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5b6a922ca6b1a66dba7871e1ad9e7b74dbc85bdd.svg</image>
-    <description>2-комн. квартира, 89.34 кв.м, Этаж 3/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401748">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401748</url>
     <location>
       <country>Россия</country>
@@ -7023,10 +7023,10 @@
       </metro>
     </location>
     <price>
-      <value>33321520</value>
+      <value>33321511</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39201789</old-price>
+    <old-price>39201778</old-price>
     <area>
       <value>75.67</value>
       <unit>кв.м</unit>
@@ -7054,7 +7054,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401829</url>
     <location>
       <country>Россия</country>
@@ -7066,10 +7066,10 @@
       </metro>
     </location>
     <price>
-      <value>33325121</value>
+      <value>33325131</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39206025</old-price>
+    <old-price>39206036</old-price>
     <area>
       <value>81.52</value>
       <unit>кв.м</unit>
@@ -7093,11 +7093,97 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401696">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401696</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>33475700</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>39383177</old-price>
+    <area>
+      <value>84.85</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>3</rooms>
+    <rooms-offered>3</rooms-offered>
+    <floor>2</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/512f5c1608160bc7093cb9fdfec4fed1a01e1aa9.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/ac1325c95aa6779f056170abac7fa849f932e24d.svg</image>
+    <description>3-комн. квартира, 84.85 кв.м, Этаж 2/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="401576">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401576</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>33625074</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>39558911</old-price>
+    <area>
+      <value>89.34</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>3</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c2ad6dfb5dfd9f16013a12af2ccac067a4f29182.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5b6a922ca6b1a66dba7871e1ad9e7b74dbc85bdd.svg</image>
+    <description>2-комн. квартира, 89.34 кв.м, Этаж 3/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401583">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401583</url>
     <location>
       <country>Россия</country>
@@ -7109,10 +7195,10 @@
       </metro>
     </location>
     <price>
-      <value>33379936</value>
+      <value>33710483</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39270513</old-price>
+    <old-price>39659392</old-price>
     <area>
       <value>89.34</value>
       <unit>кв.м</unit>
@@ -7140,7 +7226,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401703</url>
     <location>
       <country>Россия</country>
@@ -7152,10 +7238,10 @@
       </metro>
     </location>
     <price>
-      <value>33505408</value>
+      <value>33836313</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39418128</old-price>
+    <old-price>39807427</old-price>
     <area>
       <value>84.85</value>
       <unit>кв.м</unit>
@@ -7183,7 +7269,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401710</url>
     <location>
       <country>Россия</country>
@@ -7195,10 +7281,10 @@
       </metro>
     </location>
     <price>
-      <value>33586546</value>
+      <value>33925914</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39513584</old-price>
+    <old-price>39912841</old-price>
     <area>
       <value>84.85</value>
       <unit>кв.м</unit>
@@ -7226,7 +7312,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401963</url>
     <location>
       <country>Россия</country>
@@ -7238,10 +7324,10 @@
       </metro>
     </location>
     <price>
-      <value>33972048</value>
+      <value>34138547</value>
       <currency>RUR</currency>
     </price>
-    <old-price>39967115</old-price>
+    <old-price>40162996</old-price>
     <area>
       <value>79.29</value>
       <unit>кв.м</unit>
@@ -7269,7 +7355,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401775</url>
     <location>
       <country>Россия</country>
@@ -7281,10 +7367,10 @@
       </metro>
     </location>
     <price>
-      <value>34233582</value>
+      <value>34233615</value>
       <currency>RUR</currency>
     </price>
-    <old-price>40274803</old-price>
+    <old-price>40274842</old-price>
     <area>
       <value>88.65</value>
       <unit>кв.м</unit>
@@ -7308,54 +7394,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401590">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401590</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>34300697</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>40353761</old-price>
-    <area>
-      <value>89.34</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>5</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/bfabc7493967b5be0b1ba144b89ec7c2c8dcb520.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/0b8b8f4a3936eaf7f8940c1a7584b7752313f995.svg</image>
-    <description>2-комн. квартира, 89.34 кв.м, Этаж 5/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401779">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401779</url>
     <location>
       <country>Россия</country>
@@ -7367,10 +7410,10 @@
       </metro>
     </location>
     <price>
-      <value>34610345</value>
+      <value>34610378</value>
       <currency>RUR</currency>
     </price>
-    <old-price>40718053</old-price>
+    <old-price>40718092</old-price>
     <area>
       <value>88.65</value>
       <unit>кв.м</unit>
@@ -7394,11 +7437,54 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
+  <offer internal-id="401590">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
+    <url>https://psk-info.ru/flats/401590</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
+      <metro>
+        <name>Приморская</name>
+      </metro>
+    </location>
+    <price>
+      <value>34640155</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>40753124</old-price>
+    <area>
+      <value>89.34</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>5</floor>
+    <floors-total>12</floors-total>
+    <building-name>ЖК «Галерная гавань», корпус 3</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2028</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>без отделки</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/bfabc7493967b5be0b1ba144b89ec7c2c8dcb520.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/0b8b8f4a3936eaf7f8940c1a7584b7752313f995.svg</image>
+    <description>2-комн. квартира, 89.34 кв.м, Этаж 5/12, корпус 3. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/galernaya-gavan</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="401783">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401783</url>
     <location>
       <country>Россия</country>
@@ -7410,10 +7496,10 @@
       </metro>
     </location>
     <price>
-      <value>34685697</value>
+      <value>34685730</value>
       <currency>RUR</currency>
     </price>
-    <old-price>40806703</old-price>
+    <old-price>40806742</old-price>
     <area>
       <value>88.65</value>
       <unit>кв.м</unit>
@@ -7441,7 +7527,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401787</url>
     <location>
       <country>Россия</country>
@@ -7453,10 +7539,10 @@
       </metro>
     </location>
     <price>
-      <value>34770469</value>
+      <value>34770480</value>
       <currency>RUR</currency>
     </price>
-    <old-price>40906434</old-price>
+    <old-price>40906447</old-price>
     <area>
       <value>88.65</value>
       <unit>кв.м</unit>
@@ -7480,54 +7566,11 @@
       <url>https://psk-info.ru/projects/galernaya-gavan</url>
     </sales-agent>
   </offer>
-  <offer internal-id="401949">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
-    <url>https://psk-info.ru/flats/401949</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, ул. Шкиперский проток, 16-18</address>
-      <metro>
-        <name>Приморская</name>
-      </metro>
-    </location>
-    <price>
-      <value>35621731</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>41907919</old-price>
-    <area>
-      <value>68.47</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>8</floor>
-    <floors-total>12</floors-total>
-    <building-name>ЖК «Галерная гавань», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2028</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/dad6e19f19783f523abaac2fb5ef542d79883b3d.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/293f0e54503a1078e7dee8d669c02e0d6894fd9c.svg</image>
-    <description>2-комн. квартира, 68.47 кв.м, Этаж 8/12, корпус 1. ЖК «Галерная гавань» — бизнес-класс, рядом с метро Приморская. Монолитный дом, сдача 3 кв. 2028 г. Скидка 15%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/galernaya-gavan</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="401643">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401643</url>
     <location>
       <country>Россия</country>
@@ -7539,10 +7582,10 @@
       </metro>
     </location>
     <price>
-      <value>37023952</value>
+      <value>37023916</value>
       <currency>RUR</currency>
     </price>
-    <old-price>43557591</old-price>
+    <old-price>43557548</old-price>
     <area>
       <value>96.22</value>
       <unit>кв.м</unit>
@@ -7570,7 +7613,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401653</url>
     <location>
       <country>Россия</country>
@@ -7582,10 +7625,10 @@
       </metro>
     </location>
     <price>
-      <value>37535121</value>
+      <value>37535133</value>
       <currency>RUR</currency>
     </price>
-    <old-price>44158966</old-price>
+    <old-price>44158980</old-price>
     <area>
       <value>96.22</value>
       <unit>кв.м</unit>
@@ -7613,7 +7656,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401795</url>
     <location>
       <country>Россия</country>
@@ -7625,10 +7668,10 @@
       </metro>
     </location>
     <price>
-      <value>38454046</value>
+      <value>38454035</value>
       <currency>RUR</currency>
     </price>
-    <old-price>45240055</old-price>
+    <old-price>45240041</old-price>
     <area>
       <value>89.84</value>
       <unit>кв.м</unit>
@@ -7656,7 +7699,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401800</url>
     <location>
       <country>Россия</country>
@@ -7668,10 +7711,10 @@
       </metro>
     </location>
     <price>
-      <value>38845412</value>
+      <value>38845378</value>
       <currency>RUR</currency>
     </price>
-    <old-price>45700485</old-price>
+    <old-price>45700445</old-price>
     <area>
       <value>89.84</value>
       <unit>кв.м</unit>
@@ -7699,7 +7742,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401848</url>
     <location>
       <country>Россия</country>
@@ -7711,10 +7754,10 @@
       </metro>
     </location>
     <price>
-      <value>42615583</value>
+      <value>42615619</value>
       <currency>RUR</currency>
     </price>
-    <old-price>50135980</old-price>
+    <old-price>50136023</old-price>
     <area>
       <value>97.01</value>
       <unit>кв.м</unit>
@@ -7742,7 +7785,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401855</url>
     <location>
       <country>Россия</country>
@@ -7754,10 +7797,10 @@
       </metro>
     </location>
     <price>
-      <value>43502012</value>
+      <value>43502000</value>
       <currency>RUR</currency>
     </price>
-    <old-price>51178838</old-price>
+    <old-price>51178823</old-price>
     <area>
       <value>97.01</value>
       <unit>кв.м</unit>
@@ -7785,7 +7828,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401920</url>
     <location>
       <country>Россия</country>
@@ -7797,10 +7840,10 @@
       </metro>
     </location>
     <price>
-      <value>44804654</value>
+      <value>44804667</value>
       <currency>RUR</currency>
     </price>
-    <old-price>52711358</old-price>
+    <old-price>52711373</old-price>
     <area>
       <value>101.87</value>
       <unit>кв.м</unit>
@@ -7828,7 +7871,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401925</url>
     <location>
       <country>Россия</country>
@@ -7840,10 +7883,10 @@
       </metro>
     </location>
     <price>
-      <value>45237601</value>
+      <value>45237614</value>
       <currency>RUR</currency>
     </price>
-    <old-price>53220708</old-price>
+    <old-price>53220723</old-price>
     <area>
       <value>101.87</value>
       <unit>кв.м</unit>
@@ -7871,7 +7914,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401869</url>
     <location>
       <country>Россия</country>
@@ -7883,10 +7926,10 @@
       </metro>
     </location>
     <price>
-      <value>46212835</value>
+      <value>46212847</value>
       <currency>RUR</currency>
     </price>
-    <old-price>54368041</old-price>
+    <old-price>54368056</old-price>
     <area>
       <value>97.01</value>
       <unit>кв.м</unit>
@@ -7914,7 +7957,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401838</url>
     <location>
       <country>Россия</country>
@@ -7926,10 +7969,10 @@
       </metro>
     </location>
     <price>
-      <value>47365991</value>
+      <value>47366031</value>
       <currency>RUR</currency>
     </price>
-    <old-price>55724696</old-price>
+    <old-price>55724742</old-price>
     <area>
       <value>104.98</value>
       <unit>кв.м</unit>
@@ -7957,7 +8000,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401935</url>
     <location>
       <country>Россия</country>
@@ -7969,10 +8012,10 @@
       </metro>
     </location>
     <price>
-      <value>47445634</value>
+      <value>47445646</value>
       <currency>RUR</currency>
     </price>
-    <old-price>55818393</old-price>
+    <old-price>55818408</old-price>
     <area>
       <value>101.87</value>
       <unit>кв.м</unit>
@@ -8000,7 +8043,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401862</url>
     <location>
       <country>Россия</country>
@@ -8042,7 +8085,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401890</url>
     <location>
       <country>Россия</country>
@@ -8054,10 +8097,10 @@
       </metro>
     </location>
     <price>
-      <value>49078268</value>
+      <value>49078232</value>
       <currency>RUR</currency>
     </price>
-    <old-price>57739139</old-price>
+    <old-price>57739096</old-price>
     <area>
       <value>97.01</value>
       <unit>кв.м</unit>
@@ -8085,7 +8128,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401950</url>
     <location>
       <country>Россия</country>
@@ -8097,10 +8140,10 @@
       </metro>
     </location>
     <price>
-      <value>51385456</value>
+      <value>51385469</value>
       <currency>RUR</currency>
     </price>
-    <old-price>60453478</old-price>
+    <old-price>60453493</old-price>
     <area>
       <value>101.87</value>
       <unit>кв.м</unit>
@@ -8128,7 +8171,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401904</url>
     <location>
       <country>Россия</country>
@@ -8140,10 +8183,10 @@
       </metro>
     </location>
     <price>
-      <value>51861242</value>
+      <value>51861254</value>
       <currency>RUR</currency>
     </price>
-    <old-price>61013226</old-price>
+    <old-price>61013241</old-price>
     <area>
       <value>97.01</value>
       <unit>кв.м</unit>
@@ -8171,7 +8214,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401955</url>
     <location>
       <country>Россия</country>
@@ -8183,10 +8226,10 @@
       </metro>
     </location>
     <price>
-      <value>52835830</value>
+      <value>52835792</value>
       <currency>RUR</currency>
     </price>
-    <old-price>62159800</old-price>
+    <old-price>62159755</old-price>
     <area>
       <value>101.87</value>
       <unit>кв.м</unit>
@@ -8214,7 +8257,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401839</url>
     <location>
       <country>Россия</country>
@@ -8226,10 +8269,10 @@
       </metro>
     </location>
     <price>
-      <value>53573658</value>
+      <value>53573680</value>
       <currency>RUR</currency>
     </price>
-    <old-price>63027833</old-price>
+    <old-price>63027859</old-price>
     <area>
       <value>86.89</value>
       <unit>кв.м</unit>
@@ -8257,7 +8300,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401915</url>
     <location>
       <country>Россия</country>
@@ -8269,10 +8312,10 @@
       </metro>
     </location>
     <price>
-      <value>60881661</value>
+      <value>60881681</value>
       <currency>RUR</currency>
     </price>
-    <old-price>71625483</old-price>
+    <old-price>71625507</old-price>
     <area>
       <value>82.01</value>
       <unit>кв.м</unit>
@@ -8300,7 +8343,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-11T01:08:09+03:00</creation-date>
+    <creation-date>2026-12-12T02:00:03+03:00</creation-date>
     <url>https://psk-info.ru/flats/401968</url>
     <location>
       <country>Россия</country>
