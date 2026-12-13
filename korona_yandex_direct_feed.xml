@@ -1,53 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-13T00:45:15+03:00</generation-date>
-  <offer internal-id="87623">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-13T00:45:15+03:00</creation-date>
-    <url>https://psk-info.ru/flats/87623</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, наб. Реки Карповки, 31Б</address>
-      <metro>
-        <name>Петроградская</name>
-      </metro>
-    </location>
-    <price>
-      <value>67270000</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>96.1</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>2</rooms>
-    <rooms-offered>2</rooms-offered>
-    <floor>3</floor>
-    <floors-total>8</floors-total>
-    <building-name>ЖК «Северная корона», корпус 81</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2023</built-year>
-    <ready-quarter>4</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>без отделки</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/626155a262cd8ef276fcebf5406b80746d259fa6.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2fa6b191fa4d9abf9db5c9e6c1265c0e4451cd5d.svg</image>
-    <description>2-комн. квартира, 96.1 кв.м, Этаж 3/8, корпус 81. ЖК «Северная корона» — премиум-класс, рядом с метро Петроградская. Монолитный дом, сдача 4 кв. 2023 г.</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/korona</url>
-    </sales-agent>
-  </offer>
+  <generation-date>2026-12-14T00:02:17+03:00</generation-date>
   <offer internal-id="87462">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-13T00:45:15+03:00</creation-date>
+    <creation-date>2026-12-14T00:02:17+03:00</creation-date>
     <url>https://psk-info.ru/flats/87462</url>
     <location>
       <country>Россия</country>
@@ -89,7 +47,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-13T00:45:15+03:00</creation-date>
+    <creation-date>2026-12-14T00:02:17+03:00</creation-date>
     <url>https://psk-info.ru/flats/87636</url>
     <location>
       <country>Россия</country>
