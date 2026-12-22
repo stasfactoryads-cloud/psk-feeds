@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-21T17:32:18+03:00</generation-date>
+  <generation-date>2026-12-22T16:40:04+03:00</generation-date>
   <offer internal-id="336764">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336764</url>
     <location>
       <country>Россия</country>
@@ -47,7 +47,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336799</url>
     <location>
       <country>Россия</country>
@@ -89,7 +89,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336638</url>
     <location>
       <country>Россия</country>
@@ -127,11 +127,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336892">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336892</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5656819</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6285354</old-price>
+    <area>
+      <value>17.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/6e51a5b4e63e8ab4a398a8fe00cc50ffd45eca65.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 17.8 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336894">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336894</url>
     <location>
       <country>Россия</country>
@@ -170,11 +213,183 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336887">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336887</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5694663</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6327404</old-price>
+    <area>
+      <value>17.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/fd14692ae6e68bad5e1187aa52dc8c71eecc41d9.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 17.8 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336888">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336888</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5694663</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6327404</old-price>
+    <area>
+      <value>17.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/58c729867185319b64962a64902df9d2445cc8c0.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 17.8 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336730">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336730</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5724847</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6360941</old-price>
+    <area>
+      <value>20.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/87aa1aad584f2e7d7c057c14632d9d90a82f2533.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 20.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336728">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336728</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5735502</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6372780</old-price>
+    <area>
+      <value>22.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/4f75fe12e93cbb6b37da45e0f1c0950f7d245a8b.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336732">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336732</url>
     <location>
       <country>Россия</country>
@@ -213,11 +428,140 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336731">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336731</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5764488</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6404986</old-price>
+    <area>
+      <value>20.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9c0432a63b037ce25cd2405ec8d1fca36164208d.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 20.6 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336779">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336779</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5787698</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6430775</old-price>
+    <area>
+      <value>21.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e1e259e2190cfdfe94a68d1b1c5b024079af0bbe.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 21.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336852">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336852</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5788283</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6431425</old-price>
+    <area>
+      <value>20.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2a0f573b412a1e193e20dd5a950b1a63ffbc8a77.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 20.6 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336715">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336715</url>
     <location>
       <country>Россия</country>
@@ -256,11 +600,140 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336776">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336776</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5813466</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6459407</old-price>
+    <area>
+      <value>22.0</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/ed92f5c4db83e5626c5a88da118b8c2df79fcfbc.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.0 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336777">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336777</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5813466</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6459407</old-price>
+    <area>
+      <value>22.0</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0e95e83d3013681cbecde678bc310e769975ace2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.0 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336778">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336778</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5813466</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6459407</old-price>
+    <area>
+      <value>22.0</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/095a9697694b984f96f95f283457c80a1592d868.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.0 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336442">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336442</url>
     <location>
       <country>Россия</country>
@@ -303,7 +776,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336203</url>
     <location>
       <country>Россия</country>
@@ -346,7 +819,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336204</url>
     <location>
       <country>Россия</country>
@@ -385,11 +858,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336277">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336277</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5836334</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6484815</old-price>
+    <area>
+      <value>25.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336856">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336856</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5847616</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6497351</old-price>
+    <area>
+      <value>22.0</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/11a693a07a14efcc1e6ef8ce991f29dcfbb34e70.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 22.0 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336183">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336183</url>
     <location>
       <country>Россия</country>
@@ -428,11 +987,183 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336341">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336341</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5850300</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6500333</old-price>
+    <area>
+      <value>25.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>5</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/66a98d88420a268d5f99f6037569aef18b36233e.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 5/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336733">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336733</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5850878</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6500975</old-price>
+    <area>
+      <value>22.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d4dd9c9abb2aa815f43df9da0be6b830ad419be2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336734">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336734</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5850878</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6500975</old-price>
+    <area>
+      <value>22.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/64baac4be1ca03c42d6464af16f34f8243918dc8.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336891">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336891</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5852909</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6503233</old-price>
+    <area>
+      <value>20.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/39416703b209898e29ab32c5f75625b7ca016733.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 20.9 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336227">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336227</url>
     <location>
       <country>Россия</country>
@@ -471,11 +1202,226 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336760">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336760</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5858533</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6509481</old-price>
+    <area>
+      <value>21.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/72fe463c2f32db78281f431c2bb12d1a4ff4d905.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 21.7 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336325">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336325</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5869075</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6521195</old-price>
+    <area>
+      <value>22.0</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/a5655646ad04b16c093f092cbac629fd422a122d.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 22.0 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336853">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336853</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5874196</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6526885</old-price>
+    <area>
+      <value>22.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d4dd9c9abb2aa815f43df9da0be6b830ad419be2.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 22.1 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336854">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336854</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5874196</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6526885</old-price>
+    <area>
+      <value>22.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/64baac4be1ca03c42d6464af16f34f8243918dc8.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 22.1 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336469">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336469</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5880763</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6534181</old-price>
+    <area>
+      <value>25.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336239">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336239</url>
     <location>
       <country>Россия</country>
@@ -518,7 +1464,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336240</url>
     <location>
       <country>Россия</country>
@@ -561,7 +1507,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336243</url>
     <location>
       <country>Россия</country>
@@ -600,12 +1546,12 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
-  <offer internal-id="336305">
+  <offer internal-id="336533">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
-    <url>https://psk-info.ru/flats/336305</url>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336533</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -616,17 +1562,17 @@
       </metro>
     </location>
     <price>
-      <value>5897422</value>
+      <value>5894730</value>
       <currency>RUR</currency>
     </price>
-    <old-price>6552692</old-price>
+    <old-price>6549700</old-price>
     <area>
-      <value>24.5</value>
+      <value>25.3</value>
       <unit>кв.м</unit>
     </area>
     <rooms>1</rooms>
     <rooms-offered>1</rooms-offered>
-    <floor>4</floor>
+    <floor>8</floor>
     <floors-total>13</floors-total>
     <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
     <building-type>монолитный</building-type>
@@ -634,9 +1580,9 @@
     <ready-quarter>3</ready-quarter>
     <new-flat>да</new-flat>
     <renovation>чистовая отделка</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/bac171d7b543022bbd842f537afb6af30a878862.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
-    <description>1-комн. квартира, 24.5 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -647,7 +1593,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336274</url>
     <location>
       <country>Россия</country>
@@ -690,7 +1636,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336182</url>
     <location>
       <country>Россия</country>
@@ -733,7 +1679,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336435</url>
     <location>
       <country>Россия</country>
@@ -772,11 +1718,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336275">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336275</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5931025</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6590027</old-price>
+    <area>
+      <value>25.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c6f2dc02578ac8d69da93b479fd3746001cc336.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 25.5 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336724">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336724</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5936630</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6596255</old-price>
+    <area>
+      <value>25.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336499">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336499</url>
     <location>
       <country>Россия</country>
@@ -819,7 +1851,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336500</url>
     <location>
       <country>Россия</country>
@@ -862,7 +1894,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336501</url>
     <location>
       <country>Россия</country>
@@ -901,11 +1933,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336466">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336466</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5946124</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6606804</old-price>
+    <area>
+      <value>25.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d1698987edb95f73464fb69360d869b727776995.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.1 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336559">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336559</url>
     <location>
       <country>Россия</country>
@@ -948,7 +2023,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336560</url>
     <location>
       <country>Россия</country>
@@ -991,7 +2066,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336561</url>
     <location>
       <country>Россия</country>
@@ -1034,7 +2109,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336562</url>
     <location>
       <country>Россия</country>
@@ -1077,7 +2152,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336563</url>
     <location>
       <country>Россия</country>
@@ -1120,7 +2195,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336564</url>
     <location>
       <country>Россия</country>
@@ -1163,7 +2238,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336565</url>
     <location>
       <country>Россия</country>
@@ -1206,7 +2281,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336403</url>
     <location>
       <country>Россия</country>
@@ -1249,7 +2324,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336787</url>
     <location>
       <country>Россия</country>
@@ -1288,11 +2363,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336530">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336530</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5962490</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6624989</old-price>
+    <area>
+      <value>25.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d1698987edb95f73464fb69360d869b727776995.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.1 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336624">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336624</url>
     <location>
       <country>Россия</country>
@@ -1335,7 +2453,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336625</url>
     <location>
       <country>Россия</country>
@@ -1378,7 +2496,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336626</url>
     <location>
       <country>Россия</country>
@@ -1421,7 +2539,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336627</url>
     <location>
       <country>Россия</country>
@@ -1464,7 +2582,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336628</url>
     <location>
       <country>Россия</country>
@@ -1507,7 +2625,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336629</url>
     <location>
       <country>Россия</country>
@@ -1550,7 +2668,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336366</url>
     <location>
       <country>Россия</country>
@@ -1589,11 +2707,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336467">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336467</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5975806</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6639784</old-price>
+    <area>
+      <value>25.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c6f2dc02578ac8d69da93b479fd3746001cc336.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.5 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336594">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336594</url>
     <location>
       <country>Россия</country>
@@ -1632,11 +2793,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336846">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336846</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5978478</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6642754</old-price>
+    <area>
+      <value>25.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/da29cf16151009785136000727ec166fc70d99ac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.3 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336687">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336687</url>
     <location>
       <country>Россия</country>
@@ -1679,7 +2883,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336688</url>
     <location>
       <country>Россия</country>
@@ -1722,7 +2926,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336689</url>
     <location>
       <country>Россия</country>
@@ -1765,7 +2969,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336690</url>
     <location>
       <country>Россия</country>
@@ -1808,7 +3012,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336691</url>
     <location>
       <country>Россия</country>
@@ -1851,7 +3055,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336692</url>
     <location>
       <country>Россия</country>
@@ -1894,7 +3098,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336404</url>
     <location>
       <country>Россия</country>
@@ -1933,11 +3137,226 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336531">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336531</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5989883</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6655425</old-price>
+    <area>
+      <value>25.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c6f2dc02578ac8d69da93b479fd3746001cc336.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.5 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336749">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336749</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5992098</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6657886</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/5dcfac03a08ef7832098056faa1636364adc434a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336750">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336750</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5992098</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6657886</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8f6e2053e79549574d00d151bdeee784c3cfab47.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336751">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336751</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5992098</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6657886</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/bac171d7b543022bbd842f537afb6af30a878862.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336752">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336752</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5992098</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6657886</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/585fefeb2ac47c099df85faf77da9fb2b5d948e6.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336753">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336753</url>
     <location>
       <country>Россия</country>
@@ -1980,7 +3399,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336754</url>
     <location>
       <country>Россия</country>
@@ -2019,11 +3438,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336755">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336755</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5992098</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6657886</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/92dee8b88b9814eec8250dad4d8d4f82ea116446.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336468">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336468</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>5999240</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6665823</old-price>
+    <area>
+      <value>25.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8274929d5071b951d77fd45d2d9793d38179f82a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.6 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336595">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336595</url>
     <location>
       <country>Россия</country>
@@ -2062,11 +3567,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336721">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336721</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6006569</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6673965</old-price>
+    <area>
+      <value>25.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d1698987edb95f73464fb69360d869b727776995.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336815">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336815</url>
     <location>
       <country>Россия</country>
@@ -2109,7 +3657,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336816</url>
     <location>
       <country>Россия</country>
@@ -2148,11 +3696,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336337">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336337</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6008488</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6676097</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>5</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/94ac2b57c27d9afa310d1c52f4056cd1fdf86c1c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/66a98d88420a268d5f99f6037569aef18b36233e.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 5/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336532">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336532</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6013372</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6681525</old-price>
+    <area>
+      <value>25.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8274929d5071b951d77fd45d2d9793d38179f82a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.6 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336180">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336180</url>
     <location>
       <country>Россия</country>
@@ -2191,11 +3825,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336270">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336270</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6015044</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6683382</old-price>
+    <area>
+      <value>25.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9054b97cf1997d9c912d496ae2b1dedd3fbdce40.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 25.8 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336659">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336659</url>
     <location>
       <country>Россия</country>
@@ -2234,11 +3911,355 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336869">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336869</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/5dcfac03a08ef7832098056faa1636364adc434a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336870">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336870</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8f6e2053e79549574d00d151bdeee784c3cfab47.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336872">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336872</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/585fefeb2ac47c099df85faf77da9fb2b5d948e6.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336873">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336873</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c687f884df5c72ef845ae812508e5d188374bb32.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336874">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336874</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/200e375e7a9a57717e6ab2ead668266bdd8336c6.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336875">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336875</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/92dee8b88b9814eec8250dad4d8d4f82ea116446.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336876">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336876</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6021598</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6690664</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/60680c8db77f13fffbafb468f9a8023f39b3821e.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336722">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336722</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6032114</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6702349</old-price>
+    <area>
+      <value>25.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c6f2dc02578ac8d69da93b479fd3746001cc336.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.5 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336784">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336784</url>
     <location>
       <country>Россия</country>
@@ -2277,11 +4298,140 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336464">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336464</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6036862</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6707625</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/93a08a8859d75347ef29fd9a175daf2b9efdc1de.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336465">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336465</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6036862</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6707625</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/94ac2b57c27d9afa310d1c52f4056cd1fdf86c1c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336271">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336271</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6038358</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6709287</old-price>
+    <area>
+      <value>25.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c61b57f8b6ae4809cce80f1dac83a7a0ddcfbaca.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 25.9 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336236">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336236</url>
     <location>
       <country>Россия</country>
@@ -2320,11 +4470,226 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336843">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336843</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6047649</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6719611</old-price>
+    <area>
+      <value>25.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/d1698987edb95f73464fb69360d869b727776995.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.1 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336528">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336528</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6051050</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6723388</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/93a08a8859d75347ef29fd9a175daf2b9efdc1de.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336529">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336529</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6051050</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6723388</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/94ac2b57c27d9afa310d1c52f4056cd1fdf86c1c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336723">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336723</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6055769</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6728633</old-price>
+    <area>
+      <value>25.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8274929d5071b951d77fd45d2d9793d38179f82a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.6 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336748">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336748</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6058665</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6731851</old-price>
+    <area>
+      <value>24.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e95724dd3a80996e88146dd7b1e66aed38cefe12.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 24.4 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336785">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336785</url>
     <location>
       <country>Россия</country>
@@ -2367,7 +4732,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336174</url>
     <location>
       <country>Россия</country>
@@ -2410,7 +4775,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336175</url>
     <location>
       <country>Россия</country>
@@ -2453,7 +4818,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336176</url>
     <location>
       <country>Россия</country>
@@ -2496,7 +4861,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336177</url>
     <location>
       <country>Россия</country>
@@ -2539,7 +4904,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336178</url>
     <location>
       <country>Россия</country>
@@ -2582,7 +4947,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336179</url>
     <location>
       <country>Россия</country>
@@ -2625,7 +4990,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336258</url>
     <location>
       <country>Россия</country>
@@ -2668,7 +5033,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336526</url>
     <location>
       <country>Россия</country>
@@ -2707,11 +5072,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336759">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336759</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6074662</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6749625</old-price>
+    <area>
+      <value>22.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/15ed31dd70ec5d4861aa16edd2eb6cd16e88edc7.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 22.6 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336844">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336844</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6076399</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6751555</old-price>
+    <area>
+      <value>25.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0c6f2dc02578ac8d69da93b479fd3746001cc336.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336181">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336181</url>
     <location>
       <country>Россия</country>
@@ -2750,11 +5201,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336868">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336868</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6085605</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6761783</old-price>
+    <area>
+      <value>24.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e95724dd3a80996e88146dd7b1e66aed38cefe12.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.4 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336230">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336230</url>
     <location>
       <country>Россия</country>
@@ -2797,7 +5291,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336231</url>
     <location>
       <country>Россия</country>
@@ -2840,7 +5334,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336232</url>
     <location>
       <country>Россия</country>
@@ -2883,7 +5377,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336233</url>
     <location>
       <country>Россия</country>
@@ -2926,7 +5420,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336234</url>
     <location>
       <country>Россия</country>
@@ -2969,7 +5463,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336235</url>
     <location>
       <country>Россия</country>
@@ -3012,7 +5506,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336255</url>
     <location>
       <country>Россия</country>
@@ -3055,7 +5549,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336256</url>
     <location>
       <country>Россия</country>
@@ -3098,7 +5592,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336257</url>
     <location>
       <country>Россия</country>
@@ -3137,11 +5631,140 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336720">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336720</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6093612</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6770680</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/94ac2b57c27d9afa310d1c52f4056cd1fdf86c1c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336527">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336527</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6098139</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6775711</old-price>
+    <area>
+      <value>25.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>8</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c61b57f8b6ae4809cce80f1dac83a7a0ddcfbaca.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/1eb394828ec53b4edaaf1e9e69f02b01c07c569c.svg</image>
+    <description>1-комн. квартира, 25.9 кв.м, Этаж 8/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336845">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336845</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6100228</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6778032</old-price>
+    <area>
+      <value>25.6</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/8274929d5071b951d77fd45d2d9793d38179f82a.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.6 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336319">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336319</url>
     <location>
       <country>Россия</country>
@@ -3184,7 +5807,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336321</url>
     <location>
       <country>Россия</country>
@@ -3227,7 +5850,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336299</url>
     <location>
       <country>Россия</country>
@@ -3270,7 +5893,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336237</url>
     <location>
       <country>Россия</country>
@@ -3309,11 +5932,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336717">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336717</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6117322</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6797025</old-price>
+    <area>
+      <value>25.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9054b97cf1997d9c912d496ae2b1dedd3fbdce40.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 25.8 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336208">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336208</url>
     <location>
       <country>Россия</country>
@@ -3356,7 +6022,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336301</url>
     <location>
       <country>Россия</country>
@@ -3399,7 +6065,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336782</url>
     <location>
       <country>Россия</country>
@@ -3438,11 +6104,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336841">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336841</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6138245</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6820272</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/93a08a8859d75347ef29fd9a175daf2b9efdc1de.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336842">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336842</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6138245</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6820272</old-price>
+    <area>
+      <value>25.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/94ac2b57c27d9afa310d1c52f4056cd1fdf86c1c.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.7 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336264">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336264</url>
     <location>
       <country>Россия</country>
@@ -3481,11 +6233,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336839">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336839</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6162129</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6846810</old-price>
+    <area>
+      <value>25.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/9054b97cf1997d9c912d496ae2b1dedd3fbdce40.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.8 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336328">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336328</url>
     <location>
       <country>Россия</country>
@@ -3524,11 +6319,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336877">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336877</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6178153</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6864614</old-price>
+    <area>
+      <value>24.5</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c3db50a46ea555e8c843dbd608e1d2d568196dd6.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.5 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336392">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336392</url>
     <location>
       <country>Россия</country>
@@ -3567,11 +6405,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336840">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336840</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6186013</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6873348</old-price>
+    <area>
+      <value>25.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/c61b57f8b6ae4809cce80f1dac83a7a0ddcfbaca.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 25.9 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336456">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336456</url>
     <location>
       <country>Россия</country>
@@ -3610,11 +6491,226 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336695">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336695</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6249867</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6944297</old-price>
+    <area>
+      <value>23.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>10</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/3902e48f23636e4d46e29145e0f7a894da76343b.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5e14a0d0e6c0edccae6c4ca463a774eb61b46a63.svg</image>
+    <description>1-комн. квартира, 23.9 кв.м, Этаж 10/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336867">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336867</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6253059</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6947844</old-price>
+    <area>
+      <value>24.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/14ff964050ebcb9e9c6d51ea4c145e4cade0d09e.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 24.8 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336758">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336758</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6263192</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6959102</old-price>
+    <area>
+      <value>23.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/3902e48f23636e4d46e29145e0f7a894da76343b.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 23.9 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336835">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336835</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6283306</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6981452</old-price>
+    <area>
+      <value>20.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>12</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/0bb12369e3e21e9d313b1640133439c1823d010b.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aca1c63beaa9ba6e231dbd3ed2650a9497d03765.svg</image>
+    <description>1-комн. квартира, 20.8 кв.м, Этаж 12/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336836">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336836</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>6283306</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>6981452</old-price>
+    <area>
+      <value>20.8</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>12</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/3264a6ba2326ed5688c290a2276521f9dd134d06.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aca1c63beaa9ba6e231dbd3ed2650a9497d03765.svg</image>
+    <description>1-комн. квартира, 20.8 кв.м, Этаж 12/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336279">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336279</url>
     <location>
       <country>Россия</country>
@@ -3657,7 +6753,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336343</url>
     <location>
       <country>Россия</country>
@@ -3700,7 +6796,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336407</url>
     <location>
       <country>Россия</country>
@@ -3739,11 +6835,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336280">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336280</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>8225498</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>9139442</old-price>
+    <area>
+      <value>37.1</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/02b8fcab439915894669629dd12ce59a5b7ff11f.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>1-комн. квартира, 37.1 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336408">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336408</url>
     <location>
       <country>Россия</country>
@@ -3786,7 +6925,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336472</url>
     <location>
       <country>Россия</country>
@@ -3825,11 +6964,54 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336878">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336878</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>8293300</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>9214777</old-price>
+    <area>
+      <value>34.7</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>13</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2a9a411d9559ba2d92ec31bf04359d6ab6106d81.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/2954dea88913d64e233edf7e1351b6c396ab7fa0.svg</image>
+    <description>1-комн. квартира, 34.7 кв.м, Этаж 13/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336536">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336536</url>
     <location>
       <country>Россия</country>
@@ -3868,12 +7050,12 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
-  <offer internal-id="336663">
+  <offer internal-id="336726">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
-    <url>https://psk-info.ru/flats/336663</url>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336726</url>
     <location>
       <country>Россия</country>
       <region>Санкт-Петербург</region>
@@ -3884,17 +7066,17 @@
       </metro>
     </location>
     <price>
-      <value>8348382</value>
+      <value>8368864</value>
       <currency>RUR</currency>
     </price>
-    <old-price>9275981</old-price>
+    <old-price>9298737</old-price>
     <area>
       <value>37.1</value>
       <unit>кв.м</unit>
     </area>
     <rooms>1</rooms>
     <rooms-offered>1</rooms-offered>
-    <floor>10</floor>
+    <floor>11</floor>
     <floors-total>13</floors-total>
     <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
     <building-type>монолитный</building-type>
@@ -3903,8 +7085,8 @@
     <new-flat>да</new-flat>
     <renovation>чистовая отделка</renovation>
     <image>https://storage.yandexcloud.net/psk-media/media/p/p/02b8fcab439915894669629dd12ce59a5b7ff11f.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5e14a0d0e6c0edccae6c4ca463a774eb61b46a63.svg</image>
-    <description>1-комн. квартира, 37.1 кв.м, Этаж 10/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>1-комн. квартира, 37.1 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
@@ -3915,7 +7097,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336822</url>
     <location>
       <country>Россия</country>
@@ -3954,11 +7136,97 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
+  <offer internal-id="336823">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336823</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>9629015</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>10698906</old-price>
+    <area>
+      <value>39.3</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>1</rooms>
+    <rooms-offered>1</rooms-offered>
+    <floor>12</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2551d9054645adfebe0a81e7177a7dab22414cc4.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aca1c63beaa9ba6e231dbd3ed2650a9497d03765.svg</image>
+    <description>1-комн. квартира, 39.3 кв.м, Этаж 12/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336278">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336278</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>12191842</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>13546491</old-price>
+    <area>
+      <value>47.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>4</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/2b56675a6b093177c508e3db2bd199595900f3ad.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/e5c32b0e9c85380fdf8e01b9dc001f42c70951a1.svg</image>
+    <description>2-комн. квартира, 47.9 кв.м, Этаж 4/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
   <offer internal-id="336406">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-21T17:32:18+03:00</creation-date>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
     <url>https://psk-info.ru/flats/336406</url>
     <location>
       <country>Россия</country>
@@ -3991,6 +7259,92 @@
     <image>https://storage.yandexcloud.net/psk-media/media/p/p/6d69f070e3dd86cd2a1166d89bf5e4d4c3456e33.svg</image>
     <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/37150483600d5f66a6076215184ee439d1b8f939.svg</image>
     <description>2-комн. квартира, 47.9 кв.м, Этаж 6/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336470">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336470</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>12275959</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>13639955</old-price>
+    <area>
+      <value>47.9</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>7</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/35398fe9ebfcd6fc10502db4898325693e03f7c4.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/265620f814993510569f88d568abdef3682e4687.svg</image>
+    <description>2-комн. квартира, 47.9 кв.м, Этаж 7/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
+    <sales-agent>
+      <organization>Группа компаний ПСК</organization>
+      <category>застройщик</category>
+      <url>https://psk-info.ru/projects/industrial-avenir</url>
+    </sales-agent>
+  </offer>
+  <offer internal-id="336725">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-22T16:40:04+03:00</creation-date>
+    <url>https://psk-info.ru/flats/336725</url>
+    <location>
+      <country>Россия</country>
+      <region>Санкт-Петербург</region>
+      <locality-name>Санкт-Петербург</locality-name>
+      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
+      <metro>
+        <name>Кировский Завод</name>
+      </metro>
+    </location>
+    <price>
+      <value>13667048</value>
+      <currency>RUR</currency>
+    </price>
+    <old-price>15185609</old-price>
+    <area>
+      <value>63.4</value>
+      <unit>кв.м</unit>
+    </area>
+    <rooms>2</rooms>
+    <rooms-offered>2</rooms-offered>
+    <floor>11</floor>
+    <floors-total>13</floors-total>
+    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
+    <building-type>монолитный</building-type>
+    <built-year>2026</built-year>
+    <ready-quarter>3</ready-quarter>
+    <new-flat>да</new-flat>
+    <renovation>чистовая отделка</renovation>
+    <image>https://storage.yandexcloud.net/psk-media/media/p/p/540bf917f901764852997c968ea42818d67c0aac.svg</image>
+    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/74e273ac5a922eb9d1ed4ecf52f225c73cbdfb73.svg</image>
+    <description>2-комн. квартира, 63.4 кв.м, Этаж 11/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
     <sales-agent>
       <organization>Группа компаний ПСК</organization>
       <category>застройщик</category>
