@@ -1,53 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-25T16:16:46+03:00</generation-date>
-  <offer internal-id="336799">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
-    <url>https://psk-info.ru/flats/336799</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
-      <metro>
-        <name>Кировский Завод</name>
-      </metro>
-    </location>
-    <price>
-      <value>5400000</value>
-      <currency>RUR</currency>
-    </price>
-    <area>
-      <value>22.3</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>12</floor>
-    <floors-total>13</floors-total>
-    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2026</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>чистовая отделка</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/e9fae3e08bf44f51cc99ee67628d764c528be80f.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/aca1c63beaa9ba6e231dbd3ed2650a9497d03765.svg</image>
-    <description>1-комн. квартира, 22.3 кв.м, Этаж 12/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г.</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/industrial-avenir</url>
-    </sales-agent>
-  </offer>
+  <generation-date>2026-12-26T15:37:20+03:00</generation-date>
   <offer internal-id="336638">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336638</url>
     <location>
       <country>Россия</country>
@@ -89,7 +47,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336892</url>
     <location>
       <country>Россия</country>
@@ -132,7 +90,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336894</url>
     <location>
       <country>Россия</country>
@@ -175,7 +133,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336887</url>
     <location>
       <country>Россия</country>
@@ -218,7 +176,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336888</url>
     <location>
       <country>Россия</country>
@@ -261,7 +219,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336730</url>
     <location>
       <country>Россия</country>
@@ -304,7 +262,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336728</url>
     <location>
       <country>Россия</country>
@@ -347,7 +305,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336732</url>
     <location>
       <country>Россия</country>
@@ -390,7 +348,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336731</url>
     <location>
       <country>Россия</country>
@@ -433,7 +391,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336779</url>
     <location>
       <country>Россия</country>
@@ -476,7 +434,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336852</url>
     <location>
       <country>Россия</country>
@@ -515,54 +473,11 @@
       <url>https://psk-info.ru/projects/industrial-avenir</url>
     </sales-agent>
   </offer>
-  <offer internal-id="336715">
-    <type>продажа</type>
-    <property-type>жилая</property-type>
-    <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
-    <url>https://psk-info.ru/flats/336715</url>
-    <location>
-      <country>Россия</country>
-      <region>Санкт-Петербург</region>
-      <locality-name>Санкт-Петербург</locality-name>
-      <address>г. Санкт-Петербург, пр. Стачек, 62, литера А</address>
-      <metro>
-        <name>Кировский Завод</name>
-      </metro>
-    </location>
-    <price>
-      <value>5801200</value>
-      <currency>RUR</currency>
-    </price>
-    <old-price>6445778</old-price>
-    <area>
-      <value>22.0</value>
-      <unit>кв.м</unit>
-    </area>
-    <rooms>1</rooms>
-    <rooms-offered>1</rooms-offered>
-    <floor>10</floor>
-    <floors-total>13</floors-total>
-    <building-name>ЖК «Industrial AVENIR», корпус 1</building-name>
-    <building-type>монолитный</building-type>
-    <built-year>2026</built-year>
-    <ready-quarter>3</ready-quarter>
-    <new-flat>да</new-flat>
-    <renovation>чистовая отделка</renovation>
-    <image>https://storage.yandexcloud.net/psk-media/media/p/p/095a9697694b984f96f95f283457c80a1592d868.svg</image>
-    <image>https://storage.yandexcloud.net/psk-media/media/b/f/p/5e14a0d0e6c0edccae6c4ca463a774eb61b46a63.svg</image>
-    <description>1-комн. квартира, 22.0 кв.м, Этаж 10/13, корпус 1. ЖК «Industrial AVENIR» — комфорт-класс, рядом с метро Кировский Завод. Монолитный дом, сдача 3 кв. 2026 г. Скидка 10%!</description>
-    <sales-agent>
-      <organization>Группа компаний ПСК</organization>
-      <category>застройщик</category>
-      <url>https://psk-info.ru/projects/industrial-avenir</url>
-    </sales-agent>
-  </offer>
   <offer internal-id="336776">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336776</url>
     <location>
       <country>Россия</country>
@@ -605,7 +520,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336777</url>
     <location>
       <country>Россия</country>
@@ -648,7 +563,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336778</url>
     <location>
       <country>Россия</country>
@@ -691,7 +606,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336442</url>
     <location>
       <country>Россия</country>
@@ -734,7 +649,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336203</url>
     <location>
       <country>Россия</country>
@@ -777,7 +692,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336204</url>
     <location>
       <country>Россия</country>
@@ -820,7 +735,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336277</url>
     <location>
       <country>Россия</country>
@@ -863,7 +778,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336856</url>
     <location>
       <country>Россия</country>
@@ -906,7 +821,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336183</url>
     <location>
       <country>Россия</country>
@@ -949,7 +864,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336341</url>
     <location>
       <country>Россия</country>
@@ -992,7 +907,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336733</url>
     <location>
       <country>Россия</country>
@@ -1035,7 +950,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336734</url>
     <location>
       <country>Россия</country>
@@ -1078,7 +993,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336891</url>
     <location>
       <country>Россия</country>
@@ -1121,7 +1036,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336227</url>
     <location>
       <country>Россия</country>
@@ -1164,7 +1079,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336760</url>
     <location>
       <country>Россия</country>
@@ -1207,7 +1122,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336325</url>
     <location>
       <country>Россия</country>
@@ -1250,7 +1165,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336853</url>
     <location>
       <country>Россия</country>
@@ -1293,7 +1208,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336854</url>
     <location>
       <country>Россия</country>
@@ -1336,7 +1251,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336469</url>
     <location>
       <country>Россия</country>
@@ -1379,7 +1294,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336240</url>
     <location>
       <country>Россия</country>
@@ -1422,7 +1337,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336243</url>
     <location>
       <country>Россия</country>
@@ -1465,7 +1380,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336245</url>
     <location>
       <country>Россия</country>
@@ -1508,7 +1423,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336533</url>
     <location>
       <country>Россия</country>
@@ -1551,7 +1466,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336274</url>
     <location>
       <country>Россия</country>
@@ -1594,7 +1509,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336182</url>
     <location>
       <country>Россия</country>
@@ -1637,7 +1552,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336435</url>
     <location>
       <country>Россия</country>
@@ -1680,7 +1595,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336275</url>
     <location>
       <country>Россия</country>
@@ -1723,7 +1638,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336724</url>
     <location>
       <country>Россия</country>
@@ -1766,7 +1681,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336499</url>
     <location>
       <country>Россия</country>
@@ -1809,7 +1724,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336500</url>
     <location>
       <country>Россия</country>
@@ -1852,7 +1767,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336501</url>
     <location>
       <country>Россия</country>
@@ -1895,7 +1810,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336466</url>
     <location>
       <country>Россия</country>
@@ -1938,7 +1853,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336559</url>
     <location>
       <country>Россия</country>
@@ -1981,7 +1896,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336560</url>
     <location>
       <country>Россия</country>
@@ -2024,7 +1939,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336561</url>
     <location>
       <country>Россия</country>
@@ -2067,7 +1982,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336562</url>
     <location>
       <country>Россия</country>
@@ -2110,7 +2025,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336563</url>
     <location>
       <country>Россия</country>
@@ -2153,7 +2068,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336564</url>
     <location>
       <country>Россия</country>
@@ -2196,7 +2111,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336565</url>
     <location>
       <country>Россия</country>
@@ -2239,7 +2154,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336403</url>
     <location>
       <country>Россия</country>
@@ -2282,7 +2197,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336787</url>
     <location>
       <country>Россия</country>
@@ -2325,7 +2240,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336530</url>
     <location>
       <country>Россия</country>
@@ -2368,7 +2283,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336624</url>
     <location>
       <country>Россия</country>
@@ -2411,7 +2326,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336625</url>
     <location>
       <country>Россия</country>
@@ -2454,7 +2369,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336626</url>
     <location>
       <country>Россия</country>
@@ -2497,7 +2412,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336627</url>
     <location>
       <country>Россия</country>
@@ -2540,7 +2455,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336628</url>
     <location>
       <country>Россия</country>
@@ -2583,7 +2498,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336629</url>
     <location>
       <country>Россия</country>
@@ -2626,7 +2541,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336366</url>
     <location>
       <country>Россия</country>
@@ -2669,7 +2584,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336467</url>
     <location>
       <country>Россия</country>
@@ -2712,7 +2627,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336594</url>
     <location>
       <country>Россия</country>
@@ -2755,7 +2670,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336846</url>
     <location>
       <country>Россия</country>
@@ -2798,7 +2713,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336687</url>
     <location>
       <country>Россия</country>
@@ -2841,7 +2756,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336688</url>
     <location>
       <country>Россия</country>
@@ -2884,7 +2799,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336689</url>
     <location>
       <country>Россия</country>
@@ -2927,7 +2842,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336690</url>
     <location>
       <country>Россия</country>
@@ -2970,7 +2885,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336691</url>
     <location>
       <country>Россия</country>
@@ -3013,7 +2928,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336692</url>
     <location>
       <country>Россия</country>
@@ -3056,7 +2971,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336404</url>
     <location>
       <country>Россия</country>
@@ -3099,7 +3014,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336531</url>
     <location>
       <country>Россия</country>
@@ -3142,7 +3057,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336749</url>
     <location>
       <country>Россия</country>
@@ -3185,7 +3100,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336750</url>
     <location>
       <country>Россия</country>
@@ -3228,7 +3143,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336751</url>
     <location>
       <country>Россия</country>
@@ -3271,7 +3186,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336752</url>
     <location>
       <country>Россия</country>
@@ -3314,7 +3229,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336753</url>
     <location>
       <country>Россия</country>
@@ -3357,7 +3272,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336754</url>
     <location>
       <country>Россия</country>
@@ -3400,7 +3315,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336755</url>
     <location>
       <country>Россия</country>
@@ -3443,7 +3358,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336468</url>
     <location>
       <country>Россия</country>
@@ -3486,7 +3401,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336595</url>
     <location>
       <country>Россия</country>
@@ -3529,7 +3444,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336721</url>
     <location>
       <country>Россия</country>
@@ -3572,7 +3487,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336815</url>
     <location>
       <country>Россия</country>
@@ -3615,7 +3530,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336816</url>
     <location>
       <country>Россия</country>
@@ -3658,7 +3573,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336337</url>
     <location>
       <country>Россия</country>
@@ -3701,7 +3616,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336532</url>
     <location>
       <country>Россия</country>
@@ -3744,7 +3659,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336180</url>
     <location>
       <country>Россия</country>
@@ -3787,7 +3702,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336270</url>
     <location>
       <country>Россия</country>
@@ -3830,7 +3745,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336659</url>
     <location>
       <country>Россия</country>
@@ -3873,7 +3788,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336869</url>
     <location>
       <country>Россия</country>
@@ -3916,7 +3831,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336870</url>
     <location>
       <country>Россия</country>
@@ -3959,7 +3874,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336872</url>
     <location>
       <country>Россия</country>
@@ -4002,7 +3917,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336873</url>
     <location>
       <country>Россия</country>
@@ -4045,7 +3960,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336874</url>
     <location>
       <country>Россия</country>
@@ -4088,7 +4003,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336875</url>
     <location>
       <country>Россия</country>
@@ -4131,7 +4046,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336876</url>
     <location>
       <country>Россия</country>
@@ -4174,7 +4089,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336722</url>
     <location>
       <country>Россия</country>
@@ -4217,7 +4132,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336784</url>
     <location>
       <country>Россия</country>
@@ -4260,7 +4175,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336464</url>
     <location>
       <country>Россия</country>
@@ -4303,7 +4218,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336465</url>
     <location>
       <country>Россия</country>
@@ -4346,7 +4261,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336271</url>
     <location>
       <country>Россия</country>
@@ -4389,7 +4304,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336236</url>
     <location>
       <country>Россия</country>
@@ -4432,7 +4347,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336843</url>
     <location>
       <country>Россия</country>
@@ -4475,7 +4390,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336528</url>
     <location>
       <country>Россия</country>
@@ -4518,7 +4433,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336529</url>
     <location>
       <country>Россия</country>
@@ -4561,7 +4476,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336723</url>
     <location>
       <country>Россия</country>
@@ -4604,7 +4519,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336748</url>
     <location>
       <country>Россия</country>
@@ -4647,7 +4562,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336785</url>
     <location>
       <country>Россия</country>
@@ -4690,7 +4605,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336174</url>
     <location>
       <country>Россия</country>
@@ -4733,7 +4648,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336175</url>
     <location>
       <country>Россия</country>
@@ -4776,7 +4691,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336176</url>
     <location>
       <country>Россия</country>
@@ -4819,7 +4734,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336177</url>
     <location>
       <country>Россия</country>
@@ -4862,7 +4777,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336178</url>
     <location>
       <country>Россия</country>
@@ -4905,7 +4820,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336179</url>
     <location>
       <country>Россия</country>
@@ -4948,7 +4863,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336258</url>
     <location>
       <country>Россия</country>
@@ -4991,7 +4906,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336526</url>
     <location>
       <country>Россия</country>
@@ -5034,7 +4949,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336759</url>
     <location>
       <country>Россия</country>
@@ -5077,7 +4992,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336844</url>
     <location>
       <country>Россия</country>
@@ -5120,7 +5035,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336181</url>
     <location>
       <country>Россия</country>
@@ -5163,7 +5078,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336868</url>
     <location>
       <country>Россия</country>
@@ -5206,7 +5121,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336230</url>
     <location>
       <country>Россия</country>
@@ -5249,7 +5164,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336231</url>
     <location>
       <country>Россия</country>
@@ -5292,7 +5207,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336232</url>
     <location>
       <country>Россия</country>
@@ -5335,7 +5250,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336233</url>
     <location>
       <country>Россия</country>
@@ -5378,7 +5293,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336234</url>
     <location>
       <country>Россия</country>
@@ -5421,7 +5336,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336235</url>
     <location>
       <country>Россия</country>
@@ -5464,7 +5379,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336255</url>
     <location>
       <country>Россия</country>
@@ -5507,7 +5422,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336256</url>
     <location>
       <country>Россия</country>
@@ -5550,7 +5465,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336257</url>
     <location>
       <country>Россия</country>
@@ -5593,7 +5508,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336720</url>
     <location>
       <country>Россия</country>
@@ -5636,7 +5551,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336527</url>
     <location>
       <country>Россия</country>
@@ -5679,7 +5594,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336845</url>
     <location>
       <country>Россия</country>
@@ -5722,7 +5637,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336319</url>
     <location>
       <country>Россия</country>
@@ -5765,7 +5680,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336321</url>
     <location>
       <country>Россия</country>
@@ -5808,7 +5723,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336299</url>
     <location>
       <country>Россия</country>
@@ -5851,7 +5766,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336237</url>
     <location>
       <country>Россия</country>
@@ -5894,7 +5809,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336717</url>
     <location>
       <country>Россия</country>
@@ -5937,7 +5852,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336208</url>
     <location>
       <country>Россия</country>
@@ -5980,7 +5895,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336301</url>
     <location>
       <country>Россия</country>
@@ -6023,7 +5938,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336782</url>
     <location>
       <country>Россия</country>
@@ -6066,7 +5981,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336841</url>
     <location>
       <country>Россия</country>
@@ -6109,7 +6024,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336842</url>
     <location>
       <country>Россия</country>
@@ -6152,7 +6067,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336264</url>
     <location>
       <country>Россия</country>
@@ -6195,7 +6110,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336839</url>
     <location>
       <country>Россия</country>
@@ -6238,7 +6153,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336328</url>
     <location>
       <country>Россия</country>
@@ -6281,7 +6196,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336877</url>
     <location>
       <country>Россия</country>
@@ -6324,7 +6239,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336392</url>
     <location>
       <country>Россия</country>
@@ -6367,7 +6282,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336840</url>
     <location>
       <country>Россия</country>
@@ -6410,7 +6325,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336456</url>
     <location>
       <country>Россия</country>
@@ -6453,7 +6368,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336695</url>
     <location>
       <country>Россия</country>
@@ -6496,7 +6411,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336867</url>
     <location>
       <country>Россия</country>
@@ -6539,7 +6454,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336758</url>
     <location>
       <country>Россия</country>
@@ -6582,7 +6497,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336835</url>
     <location>
       <country>Россия</country>
@@ -6625,7 +6540,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336836</url>
     <location>
       <country>Россия</country>
@@ -6668,7 +6583,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336279</url>
     <location>
       <country>Россия</country>
@@ -6711,7 +6626,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336343</url>
     <location>
       <country>Россия</country>
@@ -6754,7 +6669,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336407</url>
     <location>
       <country>Россия</country>
@@ -6797,7 +6712,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336280</url>
     <location>
       <country>Россия</country>
@@ -6840,7 +6755,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336408</url>
     <location>
       <country>Россия</country>
@@ -6883,7 +6798,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336472</url>
     <location>
       <country>Россия</country>
@@ -6926,7 +6841,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336878</url>
     <location>
       <country>Россия</country>
@@ -6969,7 +6884,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336536</url>
     <location>
       <country>Россия</country>
@@ -7012,7 +6927,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336726</url>
     <location>
       <country>Россия</country>
@@ -7055,7 +6970,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336822</url>
     <location>
       <country>Россия</country>
@@ -7098,7 +7013,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336823</url>
     <location>
       <country>Россия</country>
@@ -7141,7 +7056,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336278</url>
     <location>
       <country>Россия</country>
@@ -7184,7 +7099,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336406</url>
     <location>
       <country>Россия</country>
@@ -7227,7 +7142,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336470</url>
     <location>
       <country>Россия</country>
@@ -7270,7 +7185,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-25T16:16:46+03:00</creation-date>
+    <creation-date>2026-12-26T15:37:20+03:00</creation-date>
     <url>https://psk-info.ru/flats/336725</url>
     <location>
       <country>Россия</country>
